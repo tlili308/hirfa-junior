@@ -1,0 +1,117 @@
+{"timestamp": "2026-06-07T21:18:19.467144+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "LOGIN", "result": "SUCCESS", "reason": ""}
+{"timestamp": "2026-06-07T21:23:40.583307+00:00", "user": null, "role": null, "action": "LOGIN", "result": "SUCCESS", "reason": ""}
+{"timestamp": "2026-06-07T21:24:48.462293+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "LOGIN", "result": "SUCCESS", "reason": ""}
+{"timestamp": "2026-06-07T21:25:10.798782+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_OVERRIDE", "result": "BLOCKED", "reason": "Override humain : une raison est obligatoire pour retenir un maitre qui n'est pas la recommandation n°1."}
+{"timestamp": "2026-06-07T21:25:16.794803+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_CREATE", "result": "SUCCESS", "reason": "Demande #9, maitre Maitre : Najet Bouzid (recommandation #1)"}
+{"timestamp": "2026-06-07T21:25:16.814653+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:DEMANDE->EN_REVUE", "result": "SUCCESS", "reason": "Appariement valide par le coordinateur"}
+{"timestamp": "2026-06-09T19:54:21.620141+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "LOGIN", "result": "SUCCESS", "reason": ""}
+{"timestamp": "2026-06-09T20:46:06.868106+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:DEMANDE->EN_REVUE", "result": "SUCCESS", "reason": "Dossier complet"}
+{"timestamp": "2026-06-09T20:46:06.868814+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:EN_REVUE->ACTIVE", "result": "SUCCESS", "reason": "Profil valide"}
+{"timestamp": "2026-06-09T20:46:06.871622+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "SESSION_RECORDED", "result": "SUCCESS", "reason": "Session 2026-03-31 (40 h)"}
+{"timestamp": "2026-06-09T20:46:06.873715+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "SESSION_RECORDED", "result": "SUCCESS", "reason": "Session 2026-04-20 (40 h)"}
+{"timestamp": "2026-06-09T20:46:06.875339+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "SESSION_RECORDED", "result": "SUCCESS", "reason": "Session 2026-05-10 (40 h)"}
+{"timestamp": "2026-06-09T20:46:06.878398+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:ACTIVE->CLOTUREE", "result": "SUCCESS", "reason": "Objectifs atteints"}
+{"timestamp": "2026-06-09T20:46:06.879919+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:CLOTUREE->CERTIFIEE", "result": "SUCCESS", "reason": "120 h + 3 competences validees"}
+{"timestamp": "2026-06-09T20:46:06.880474+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:DEMANDE->EN_REVUE", "result": "SUCCESS", "reason": "Soumettre a la revue"}
+{"timestamp": "2026-06-09T20:46:06.880829+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:EN_REVUE->ACTIVE", "result": "SUCCESS", "reason": "Approuver et activer"}
+{"timestamp": "2026-06-09T20:46:06.882554+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "SESSION_RECORDED", "result": "SUCCESS", "reason": "Session 2026-05-20 (15 h)"}
+{"timestamp": "2026-06-09T20:46:06.884158+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "SESSION_RECORDED", "result": "SUCCESS", "reason": "Session 2026-05-30 (15 h)"}
+{"timestamp": "2026-06-09T20:46:06.886132+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "SESSION_RECORDED", "result": "SUCCESS", "reason": "Session 2026-06-06 (15 h)"}
+{"timestamp": "2026-06-09T20:46:06.888230+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:DEMANDE->EN_REVUE", "result": "SUCCESS", "reason": "Soumettre a la revue"}
+{"timestamp": "2026-06-09T20:46:06.888591+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:EN_REVUE->ACTIVE", "result": "SUCCESS", "reason": "Approuver et activer"}
+{"timestamp": "2026-06-09T20:46:06.890239+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "SESSION_RECORDED", "result": "SUCCESS", "reason": "Session 2026-04-30 (15 h)"}
+{"timestamp": "2026-06-09T20:46:06.892098+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "SESSION_RECORDED", "result": "SUCCESS", "reason": "Session 2026-05-05 (15 h)"}
+{"timestamp": "2026-06-09T20:46:06.892580+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:ACTIVE->SUSPENDUE", "result": "SUCCESS", "reason": "Pause estivale"}
+{"timestamp": "2026-06-09T20:46:06.893285+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:DEMANDE->EN_REVUE", "result": "SUCCESS", "reason": "A examiner"}
+{"timestamp": "2026-06-09T20:46:06.893796+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:DEMANDE->EN_REVUE", "result": "SUCCESS", "reason": "Soumettre a la revue"}
+{"timestamp": "2026-06-09T20:46:06.894155+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:EN_REVUE->ACTIVE", "result": "SUCCESS", "reason": "Approuver et activer"}
+{"timestamp": "2026-06-09T20:46:06.895907+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "SESSION_RECORDED", "result": "SUCCESS", "reason": "Session 2026-04-30 (10 h)"}
+{"timestamp": "2026-06-09T20:55:23.705692+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "LOGIN", "result": "SUCCESS", "reason": ""}
+{"timestamp": "2026-06-09T21:00:51.627617+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:DEMANDE->EN_REVUE", "result": "SUCCESS", "reason": "Dossier complet"}
+{"timestamp": "2026-06-09T21:00:51.628385+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:EN_REVUE->ACTIVE", "result": "SUCCESS", "reason": "Profil valide"}
+{"timestamp": "2026-06-09T21:00:51.630805+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "SESSION_RECORDED", "result": "SUCCESS", "reason": "Session 2026-03-31 (40 h)"}
+{"timestamp": "2026-06-09T21:00:51.632865+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "SESSION_RECORDED", "result": "SUCCESS", "reason": "Session 2026-04-20 (40 h)"}
+{"timestamp": "2026-06-09T21:00:51.634806+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "SESSION_RECORDED", "result": "SUCCESS", "reason": "Session 2026-05-10 (40 h)"}
+{"timestamp": "2026-06-09T21:00:51.637597+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:ACTIVE->CLOTUREE", "result": "SUCCESS", "reason": "Objectifs atteints"}
+{"timestamp": "2026-06-09T21:00:51.638918+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:CLOTUREE->CERTIFIEE", "result": "SUCCESS", "reason": "120 h + 3 competences validees"}
+{"timestamp": "2026-06-09T21:00:51.639560+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:DEMANDE->EN_REVUE", "result": "SUCCESS", "reason": "Soumettre a la revue"}
+{"timestamp": "2026-06-09T21:00:51.639970+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:EN_REVUE->ACTIVE", "result": "SUCCESS", "reason": "Approuver et activer"}
+{"timestamp": "2026-06-09T21:00:51.642149+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "SESSION_RECORDED", "result": "SUCCESS", "reason": "Session 2026-05-20 (15 h)"}
+{"timestamp": "2026-06-09T21:00:51.643839+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "SESSION_RECORDED", "result": "SUCCESS", "reason": "Session 2026-05-30 (15 h)"}
+{"timestamp": "2026-06-09T21:00:51.645453+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "SESSION_RECORDED", "result": "SUCCESS", "reason": "Session 2026-06-06 (15 h)"}
+{"timestamp": "2026-06-09T21:00:51.648086+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:DEMANDE->EN_REVUE", "result": "SUCCESS", "reason": "Soumettre a la revue"}
+{"timestamp": "2026-06-09T21:00:51.648517+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:EN_REVUE->ACTIVE", "result": "SUCCESS", "reason": "Approuver et activer"}
+{"timestamp": "2026-06-09T21:00:51.650353+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "SESSION_RECORDED", "result": "SUCCESS", "reason": "Session 2026-04-30 (15 h)"}
+{"timestamp": "2026-06-09T21:00:51.651995+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "SESSION_RECORDED", "result": "SUCCESS", "reason": "Session 2026-05-05 (15 h)"}
+{"timestamp": "2026-06-09T21:00:51.652398+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:ACTIVE->SUSPENDUE", "result": "SUCCESS", "reason": "Pause estivale"}
+{"timestamp": "2026-06-09T21:00:51.653220+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:DEMANDE->EN_REVUE", "result": "SUCCESS", "reason": "A examiner"}
+{"timestamp": "2026-06-09T21:00:51.653757+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:DEMANDE->EN_REVUE", "result": "SUCCESS", "reason": "Soumettre a la revue"}
+{"timestamp": "2026-06-09T21:00:51.654167+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:EN_REVUE->ACTIVE", "result": "SUCCESS", "reason": "Approuver et activer"}
+{"timestamp": "2026-06-09T21:00:51.656147+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "SESSION_RECORDED", "result": "SUCCESS", "reason": "Session 2026-04-30 (10 h)"}
+{"timestamp": "2026-06-09T21:09:09.638888+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "LOGIN", "result": "SUCCESS", "reason": ""}
+{"timestamp": "2026-06-09T21:12:51.640136+00:00", "user": null, "role": null, "action": "LOGIN", "result": "SUCCESS", "reason": ""}
+{"timestamp": "2026-06-09T21:13:24.646858+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "LOGIN", "result": "SUCCESS", "reason": ""}
+{"timestamp": "2026-06-09T21:15:30.344810+00:00", "user": null, "role": null, "action": "LOGIN", "result": "SUCCESS", "reason": ""}
+{"timestamp": "2026-06-09T21:15:53.747923+00:00", "user": null, "role": null, "action": "SKILL_VALIDATION_REQUEST", "result": "SUCCESS", "reason": "Demande de validation : Tournage avance [Intermediaire]"}
+{"timestamp": "2026-06-09T21:17:27.787207+00:00", "user": null, "role": null, "action": "LOGIN", "result": "SUCCESS", "reason": ""}
+{"timestamp": "2026-06-09T21:22:41.700318+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "LOGIN", "result": "SUCCESS", "reason": ""}
+{"timestamp": "2026-06-09T21:24:51.920319+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:DEMANDE->EN_REVUE", "result": "SUCCESS", "reason": "Dossier complet"}
+{"timestamp": "2026-06-09T21:24:51.921024+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:EN_REVUE->ACTIVE", "result": "SUCCESS", "reason": "Profil valide"}
+{"timestamp": "2026-06-09T21:24:51.924040+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "SESSION_RECORDED", "result": "SUCCESS", "reason": "Session 2026-03-31 (40 h)"}
+{"timestamp": "2026-06-09T21:24:51.925973+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "SESSION_RECORDED", "result": "SUCCESS", "reason": "Session 2026-04-20 (40 h)"}
+{"timestamp": "2026-06-09T21:24:51.927586+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "SESSION_RECORDED", "result": "SUCCESS", "reason": "Session 2026-05-10 (40 h)"}
+{"timestamp": "2026-06-09T21:24:51.931837+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:ACTIVE->CLOTUREE", "result": "SUCCESS", "reason": "Objectifs atteints"}
+{"timestamp": "2026-06-09T21:24:51.933193+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:CLOTUREE->CERTIFIEE", "result": "SUCCESS", "reason": "120 h + 3 competences validees"}
+{"timestamp": "2026-06-09T21:24:51.933741+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:DEMANDE->EN_REVUE", "result": "SUCCESS", "reason": "Soumettre a la revue"}
+{"timestamp": "2026-06-09T21:24:51.934122+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:EN_REVUE->ACTIVE", "result": "SUCCESS", "reason": "Approuver et activer"}
+{"timestamp": "2026-06-09T21:24:51.935834+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "SESSION_RECORDED", "result": "SUCCESS", "reason": "Session 2026-05-20 (15 h)"}
+{"timestamp": "2026-06-09T21:24:51.937881+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "SESSION_RECORDED", "result": "SUCCESS", "reason": "Session 2026-05-30 (15 h)"}
+{"timestamp": "2026-06-09T21:24:51.939685+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "SESSION_RECORDED", "result": "SUCCESS", "reason": "Session 2026-06-06 (15 h)"}
+{"timestamp": "2026-06-09T21:24:51.941654+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:DEMANDE->EN_REVUE", "result": "SUCCESS", "reason": "Soumettre a la revue"}
+{"timestamp": "2026-06-09T21:24:51.942039+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:EN_REVUE->ACTIVE", "result": "SUCCESS", "reason": "Approuver et activer"}
+{"timestamp": "2026-06-09T21:24:51.943814+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "SESSION_RECORDED", "result": "SUCCESS", "reason": "Session 2026-04-30 (15 h)"}
+{"timestamp": "2026-06-09T21:24:51.946059+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "SESSION_RECORDED", "result": "SUCCESS", "reason": "Session 2026-05-05 (15 h)"}
+{"timestamp": "2026-06-09T21:24:51.946467+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:ACTIVE->SUSPENDUE", "result": "SUCCESS", "reason": "Pause estivale"}
+{"timestamp": "2026-06-09T21:24:51.947156+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:DEMANDE->EN_REVUE", "result": "SUCCESS", "reason": "A examiner"}
+{"timestamp": "2026-06-09T21:24:51.947647+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:DEMANDE->EN_REVUE", "result": "SUCCESS", "reason": "Soumettre a la revue"}
+{"timestamp": "2026-06-09T21:24:51.948019+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:EN_REVUE->ACTIVE", "result": "SUCCESS", "reason": "Approuver et activer"}
+{"timestamp": "2026-06-09T21:24:51.949750+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "SESSION_RECORDED", "result": "SUCCESS", "reason": "Session 2026-04-30 (10 h)"}
+{"timestamp": "2026-06-09T21:26:22.257034+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:DEMANDE->EN_REVUE", "result": "SUCCESS", "reason": "Dossier complet"}
+{"timestamp": "2026-06-09T21:26:22.258284+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:EN_REVUE->ACTIVE", "result": "SUCCESS", "reason": "Profil valide"}
+{"timestamp": "2026-06-09T21:26:22.262183+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "SESSION_RECORDED", "result": "SUCCESS", "reason": "Session 2026-03-31 (40 h)"}
+{"timestamp": "2026-06-09T21:26:22.265325+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "SESSION_RECORDED", "result": "SUCCESS", "reason": "Session 2026-04-20 (40 h)"}
+{"timestamp": "2026-06-09T21:26:22.268463+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "SESSION_RECORDED", "result": "SUCCESS", "reason": "Session 2026-05-10 (40 h)"}
+{"timestamp": "2026-06-09T21:26:22.273229+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:ACTIVE->CLOTUREE", "result": "SUCCESS", "reason": "Objectifs atteints"}
+{"timestamp": "2026-06-09T21:26:22.275457+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:CLOTUREE->CERTIFIEE", "result": "SUCCESS", "reason": "120 h + 3 competences validees"}
+{"timestamp": "2026-06-09T21:26:22.276556+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:DEMANDE->EN_REVUE", "result": "SUCCESS", "reason": "Soumettre a la revue"}
+{"timestamp": "2026-06-09T21:26:22.277286+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:EN_REVUE->ACTIVE", "result": "SUCCESS", "reason": "Approuver et activer"}
+{"timestamp": "2026-06-09T21:26:22.280570+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "SESSION_RECORDED", "result": "SUCCESS", "reason": "Session 2026-05-20 (15 h)"}
+{"timestamp": "2026-06-09T21:26:22.283727+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "SESSION_RECORDED", "result": "SUCCESS", "reason": "Session 2026-05-30 (15 h)"}
+{"timestamp": "2026-06-09T21:26:22.286746+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "SESSION_RECORDED", "result": "SUCCESS", "reason": "Session 2026-06-06 (15 h)"}
+{"timestamp": "2026-06-09T21:26:22.290191+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:DEMANDE->EN_REVUE", "result": "SUCCESS", "reason": "Soumettre a la revue"}
+{"timestamp": "2026-06-09T21:26:22.290887+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:EN_REVUE->ACTIVE", "result": "SUCCESS", "reason": "Approuver et activer"}
+{"timestamp": "2026-06-09T21:26:22.293990+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "SESSION_RECORDED", "result": "SUCCESS", "reason": "Session 2026-04-30 (15 h)"}
+{"timestamp": "2026-06-09T21:26:22.296918+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "SESSION_RECORDED", "result": "SUCCESS", "reason": "Session 2026-05-05 (15 h)"}
+{"timestamp": "2026-06-09T21:26:22.297599+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:ACTIVE->SUSPENDUE", "result": "SUCCESS", "reason": "Pause estivale"}
+{"timestamp": "2026-06-09T21:26:22.298909+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:DEMANDE->EN_REVUE", "result": "SUCCESS", "reason": "A examiner"}
+{"timestamp": "2026-06-09T21:26:22.299896+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:DEMANDE->EN_REVUE", "result": "SUCCESS", "reason": "Soumettre a la revue"}
+{"timestamp": "2026-06-09T21:26:22.300565+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:EN_REVUE->ACTIVE", "result": "SUCCESS", "reason": "Approuver et activer"}
+{"timestamp": "2026-06-09T21:26:22.303387+00:00", "user": "coordinateur", "role": "Coordinateur", "action": "SESSION_RECORDED", "result": "SUCCESS", "reason": "Session 2026-04-30 (10 h)"}
+{"timestamp": "2026-06-09T21:26:24.091535+00:00", "user": "ev_coord", "role": "Coordinateur", "action": "MENTORSHIP_CREATE", "result": "SUCCESS", "reason": "Demande #18, maitre Maitre : ev_master (recommandation #1) : Validation du coordinateur"}
+{"timestamp": "2026-06-09T21:26:24.092143+00:00", "user": "ev_coord", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:DEMANDE->EN_REVUE", "result": "SUCCESS", "reason": "Appariement valide par le coordinateur"}
+{"timestamp": "2026-06-09T21:26:24.096725+00:00", "user": "ev_master", "role": "Maitre artisan", "action": "MENTORSHIP_TRANSITION:EN_REVUE->ACTIVE", "result": "SUCCESS", "reason": "Maitre : accepte"}
+{"timestamp": "2026-06-09T21:26:24.183202+00:00", "user": "ev_master", "role": "Maitre artisan", "action": "SESSION_RECORDED", "result": "SUCCESS", "reason": "Session 2026-06-09 (100 h)"}
+{"timestamp": "2026-06-09T21:26:24.187701+00:00", "user": "ev_appr", "role": "Apprenti", "action": "SKILL_VALIDATION_REQUEST", "result": "SUCCESS", "reason": "Demande de validation : Competence 1 [Debutant]"}
+{"timestamp": "2026-06-09T21:26:24.190137+00:00", "user": "ev_appr", "role": "Apprenti", "action": "SKILL_VALIDATION_REQUEST", "result": "SUCCESS", "reason": "Demande de validation : Competence 2 [Debutant]"}
+{"timestamp": "2026-06-09T21:26:24.192501+00:00", "user": "ev_appr", "role": "Apprenti", "action": "SKILL_VALIDATION_REQUEST", "result": "SUCCESS", "reason": "Demande de validation : Competence 3 [Debutant]"}
+{"timestamp": "2026-06-09T21:26:24.197632+00:00", "user": "ev_master", "role": "Maitre artisan", "action": "SKILL_VALIDATION_DECIDE", "result": "SUCCESS", "reason": "Competence 3 [Debutant] -> Approuvee"}
+{"timestamp": "2026-06-09T21:26:24.200798+00:00", "user": "ev_master", "role": "Maitre artisan", "action": "SKILL_VALIDATION_DECIDE", "result": "SUCCESS", "reason": "Competence 2 [Debutant] -> Approuvee"}
+{"timestamp": "2026-06-09T21:26:24.203838+00:00", "user": "ev_master", "role": "Maitre artisan", "action": "SKILL_VALIDATION_DECIDE", "result": "SUCCESS", "reason": "Competence 1 [Debutant] -> Approuvee"}
+{"timestamp": "2026-06-09T21:26:24.224056+00:00", "user": "ev_coord", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:ACTIVE->CLOTUREE", "result": "SUCCESS", "reason": "Transition via UI"}
+{"timestamp": "2026-06-09T21:26:24.226660+00:00", "user": "ev_coord", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:CLOTUREE->CERTIFIEE", "result": "SUCCESS", "reason": "Transition via UI"}
+{"timestamp": "2026-06-09T21:26:24.323126+00:00", "user": "ev_coord", "role": "Coordinateur", "action": "SKILL_IMPORT", "result": "BLOCKED", "reason": "Schema invalide : colonnes manquantes craft, level, name. En-tete attendu : craft, level, name, prerequisites."}
+{"timestamp": "2026-06-09T21:26:24.334928+00:00", "user": "ev_appr", "role": "Apprenti", "action": "SKILL_VALIDATION_DECIDE", "result": "BLOCKED", "reason": "Un apprenti ne peut pas valider ses propres competences : seul le maitre (ou le coordinateur) le peut."}
+{"timestamp": "2026-06-09T21:26:24.345133+00:00", "user": "ev_coord", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:DEMANDE->EN_REVUE", "result": "SUCCESS", "reason": "Soumettre a la revue"}
+{"timestamp": "2026-06-09T21:26:24.345586+00:00", "user": "ev_coord", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:EN_REVUE->ACTIVE", "result": "SUCCESS", "reason": "Approuver et activer"}
+{"timestamp": "2026-06-09T21:26:24.348932+00:00", "user": "ev_coord", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:ACTIVE->CLOTUREE", "result": "SUCCESS", "reason": "Transition via UI"}
+{"timestamp": "2026-06-09T21:26:24.350963+00:00", "user": "ev_coord", "role": "Coordinateur", "action": "MENTORSHIP_TRANSITION:CLOTUREE->CERTIFIEE", "result": "BLOCKED", "reason": "Transition via UI | Certification impossible : 0.0 h cumulees sur les 100 h requises."}

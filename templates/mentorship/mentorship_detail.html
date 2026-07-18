@@ -1,0 +1,139 @@
+{% extends "base.html" %}
+{% load mentorship_extras %}
+{% block title %}Mentorat #{{ m.id }} &mdash; Hirfa Junior{% endblock %}
+{% block content %}
+    <h1>Mentorat #{{ m.id }}
+        <span class="badge badge-{{ m.state }}">{{ m.get_state_display }}</span>
+    </h1>
+
+    <!-- ===================== FAITS ===================== -->
+    <div class="panel panel-fact">
+        <h2><span class="tag-fact">FAITS</span> Parcours</h2>
+        <table class="kv">
+            <tr><td>Apprenti</td><td>{{ m.apprentice.user.get_full_name|default:m.apprentice.user.username }} ({{ m.apprentice.get_region_display }})</td></tr>
+            <tr><td>Maitre</td><td>{{ m.master.user.get_full_name|default:m.master.user.username }} ({{ m.master.get_region_display }})</td></tr>
+            <tr><td>Metier</td><td>{{ m.craft.name }} &mdash; risque {{ m.craft.get_risk_level_display }}</td></tr>
+            <tr><td>Heures cumulees</td><td>{{ m.total_hours }} h</td></tr>
+            <tr><td>Debut / Fin</td><td>{{ m.start_date|default:"—" }} / {{ m.end_date|default:"—" }}</td></tr>
+            <tr><td>Adherence (30 j)</td><td>{{ adherence.effective }}/{{ adherence.expected }} sessions &mdash; {{ adherence.percent }}%</td></tr>
+            <tr><td>Eligibilite certification</td>
+                <td>
+                    {% if eligibility.eligible %}<span class="badge badge-APPROUVEE">Eligible</span>
+                    {% else %}<span class="badge badge-REJETEE">Non eligible</span>
+                        <ul class="muted">{% for r in eligibility.reasons %}<li>{{ r }}</li>{% endfor %}</ul>
+                    {% endif %}
+                </td></tr>
+        </table>
+        <a class="btn btn-sm" href="{% url 'mentorship:convention_pdf' m.pk %}">Convention PDF (direct)</a>
+        <form method="post" action="{% url 'mentorship:convention_async' m.pk %}" style="display:inline">
+            {% csrf_token %}
+            <button type="submit" class="btn btn-sm btn-muted">Convention PDF (async)</button>
+        </form>
+    </div>
+
+    <!-- ===================== ACTIONS ===================== -->
+    <div class="panel">
+        <h2>Actions</h2>
+
+        {% if m.state == 'EN_REVUE' and is_the_master %}
+        <form method="post" action="{% url 'mentorship:master_decision' m.pk %}" style="display:inline">
+            {% csrf_token %}
+            <button name="decision" value="accept" class="btn">Accepter le mentorat</button>
+            <button name="decision" value="refuse" class="btn btn-danger">Refuser</button>
+        </form>
+        {% endif %}
+
+        {% if is_coordinator %}
+            <p class="muted">Transitions disponibles (coordinateur) :</p>
+            {% for target in allowed_targets %}
+            <form method="post" action="{% url 'mentorship:transition' m.pk %}" style="display:inline">
+                {% csrf_token %}
+                <input type="hidden" name="target" value="{{ target }}">
+                <button type="submit" class="btn btn-sm">&rarr; {{ target }}</button>
+            </form>
+            {% empty %}<span class="muted">Aucune (etat terminal).</span>{% endfor %}
+        {% endif %}
+
+        {% if is_the_master or is_coordinator %}
+        <p style="margin-top:1rem"><a class="btn btn-sm" href="{% url 'mentorship:session_create' m.pk %}">+ Enregistrer une session</a></p>
+        {% endif %}
+    </div>
+
+    <!-- ===================== SESSIONS (FAITS) ===================== -->
+    <div class="panel panel-fact">
+        <h2><span class="tag-fact">FAITS</span> Sessions ({{ sessions|length }})</h2>
+        <table class="grid">
+            <tr><th>Date</th><th>Heures</th><th>Competences</th><th>Notes</th><th></th></tr>
+            {% for s in sessions %}
+            <tr>
+                <td>{{ s.date }}</td>
+                <td>{{ s.hours }}</td>
+                <td>{% for sk in s.skills_worked.all %}{{ sk.name }}{% if not forloop.last %}, {% endif %}{% endfor %}</td>
+                <td>{{ s.notes|truncatechars:40 }}</td>
+                <td>
+                    {% if s.is_locked %}<span class="muted">figee</span>
+                    {% elif is_the_master or is_coordinator %}<a class="btn btn-sm" href="{% url 'mentorship:session_edit' s.pk %}">Modifier</a>{% endif %}
+                </td>
+            </tr>
+            {% empty %}<tr><td colspan="5" class="muted">Aucune session.</td></tr>
+            {% endfor %}
+        </table>
+    </div>
+
+    <!-- ===================== COMPETENCES & VALIDATION ===================== -->
+    <div class="panel">
+        <h2>Competences du metier &amp; validation</h2>
+        <table class="grid">
+            <tr><th>Competence</th><th>Niveau</th><th>Statut</th><th></th></tr>
+            {% for sk in craft_skills %}
+            <tr>
+                <td>{{ sk.name }}</td>
+                <td>{{ sk.get_level_display }}</td>
+                <td>
+                    {% if sk.id in validations %}
+                        {% with val=validations|get_item:sk.id %}
+                        <span class="badge badge-{{ val.status }}">{{ val.get_status_display }}</span>
+                        {% endwith %}
+                    {% else %}<span class="muted">—</span>{% endif %}
+                </td>
+                <td>
+                    {% if sk.id in validations %}
+                        {% with val=validations|get_item:sk.id %}
+                        {% if val.status == 'EN_ATTENTE' and is_the_master or val.status == 'EN_ATTENTE' and is_coordinator %}
+                        <form method="post" action="{% url 'mentorship:skill_validation_decide' val.id %}" style="display:inline">
+                            {% csrf_token %}
+                            <button name="decision" value="approve" class="btn btn-sm">Approuver</button>
+                            <button name="decision" value="reject" class="btn btn-sm btn-danger">Rejeter</button>
+                        </form>
+                        {% endif %}
+                        {% endwith %}
+                    {% elif is_the_apprentice %}
+                        <form method="post" action="{% url 'mentorship:skill_validation_request' m.pk sk.id %}" style="display:inline">
+                            {% csrf_token %}
+                            <button type="submit" class="btn btn-sm">Demander la validation</button>
+                        </form>
+                    {% endif %}
+                </td>
+            </tr>
+            {% endfor %}
+        </table>
+    </div>
+
+    <!-- ===================== TIMELINE (FAITS, audit) ===================== -->
+    <div class="panel panel-fact">
+        <h2><span class="tag-fact">FAITS</span> Timeline (qui / quand / quoi)</h2>
+        <ul class="timeline">
+            {% for log in audit %}
+            <li class="{% if log.result == 'BLOCKED' %}blocked{% else %}success{% endif %}">
+                <strong>{{ log.timestamp|date:"d/m/Y H:i" }}</strong> &mdash;
+                {{ log.user.username|default:"systeme" }}
+                {% if log.user %}({{ log.user.get_role_display }}){% endif %} :
+                <code>{{ log.action }}</code>
+                <span class="badge badge-{% if log.result == 'BLOCKED' %}REJETEE{% else %}APPROUVEE{% endif %}">{{ log.get_result_display }}</span>
+                {% if log.reason %}<div class="muted">{{ log.reason }}</div>{% endif %}
+            </li>
+            {% empty %}<li class="muted">Aucun evenement.</li>
+            {% endfor %}
+        </ul>
+    </div>
+{% endblock %}

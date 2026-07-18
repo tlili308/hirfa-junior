@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Configuration du matching &mdash; Hirfa Junior{% endblock %}
+{% block content %}
+    <h1>Configuration du matching &amp; des seuils</h1>
+    <p class="helptext">Seuils ajustables par le coordinateur (ex : distance max en km).
+        Ils s'appliquent immediatement aux recommandations et a la certification.</p>
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Enregistrer</button>
+    </form>
+{% endblock %}

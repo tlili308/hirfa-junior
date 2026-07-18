@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block title %}Demande #{{ req.id }} &mdash; Hirfa Junior{% endblock %}
+{% block content %}
+    <h1>Demande de mentorat #{{ req.id }}</h1>
+
+    <div class="panel panel-fact">
+        <h2><span class="tag-fact">FAITS</span> Demande</h2>
+        <table class="kv">
+            <tr><td>Apprenti</td><td>{{ req.apprentice.user.get_full_name|default:req.apprentice.user.username }}</td></tr>
+            <tr><td>Metier vise</td><td>{{ req.craft.name }} ({{ req.craft.get_risk_level_display }})</td></tr>
+            <tr><td>Region souhaitee</td><td>{{ req.get_region_display }}</td></tr>
+            <tr><td>Disponibilites</td><td>{{ req.availability|default:"—" }}</td></tr>
+            <tr><td>Statut</td><td><span class="badge badge-{{ req.status }}">{{ req.get_status_display }}</span></td></tr>
+        </table>
+    </div>
+
+    <div class="panel panel-reco">
+        <h2><span class="tag-reco">RECOMMANDATIONS</span> Maitres proposes (scores explicables)</h2>
+        <p class="helptext">Chaque score est la somme de regles nommees : aucune boite noire.</p>
+        {% for rec in recommendations %}
+        <div style="background:#fff;border-radius:6px;padding:.8rem 1rem;margin-bottom:.8rem">
+            <strong>#{{ rec.rank }} &mdash; {{ rec.master.user.get_full_name|default:rec.master.user.username }}</strong>
+            &nbsp; <span class="badge" style="background:#d08700">Score {{ rec.score }}/100</span>
+            {% if rec.distance_km is not None %}<span class="muted">&nbsp;{{ rec.distance_km }} km</span>{% endif %}
+            <div style="margin:.4rem 0">
+                <span class="tag-fact">Couvertes</span>
+                {{ rec.covered_skills|join:", "|default:"aucune" }}<br>
+                <span class="tag-reco">Non couvertes</span>
+                {{ rec.uncovered_skills|join:", "|default:"aucune" }}
+            </div>
+            <table class="grid" style="margin-top:.5rem">
+                <tr><th>Regle</th><th>Points</th><th>Detail</th></tr>
+                {% for rule in rec.rule_breakdown %}
+                <tr><td>{{ rule.rule }}</td><td>+{{ rule.points }}</td><td>{{ rule.detail }}</td></tr>
+                {% endfor %}
+            </table>
+            {% if can_choose %}
+            <form method="post" action="{% url 'mentorship:request_choose_master' req.pk rec.master.pk %}" style="margin-top:.5rem">
+                {% csrf_token %}
+                <input type="text" name="reason" class="form-control" style="max-width:420px;display:inline-block"
+                       placeholder="{% if rec.rank == 1 %}Raison (optionnelle){% else %}Raison OBLIGATOIRE (override du n°1){% endif %}">
+                <button type="submit" class="btn btn-sm">
+                    {% if rec.rank == 1 %}Valider ce maitre (reco n°1){% else %}Override humain &rarr; retenir ce maitre{% endif %}
+                </button>
+            </form>
+            {% endif %}
+        </div>
+        {% empty %}
+        <p class="muted">Aucun maitre ne correspond (metier, places ou distance max).</p>
+        {% endfor %}
+    </div>
+{% endblock %}

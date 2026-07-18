@@ -1,0 +1,1908 @@
+[
+{
+  "model": "accounts.customuser",
+  "pk": 1,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$b7OyTVztnhum0CmQ8xfEMz$yGXPextbx4zHb7GFAMhHe24NqZVyeBe/sSJpqDY4vTo=",
+    "last_login": "2026-06-07T20:43:17.015Z",
+    "is_superuser": true,
+    "username": "coordinateur",
+    "first_name": "Coordina",
+    "last_name": "Teur",
+    "email": "coordinateur@hirfa.tn",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-06-07T20:16:06.597Z",
+    "role": "COORDINATEUR",
+    "birth_date": null,
+    "region": "TUNIS",
+    "phone": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.customuser",
+  "pk": 2,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$NQ51tyiTXNQf56XHZlfsmC$6HOKssw2qqp5sssOl80RyIf52YpSjjyfqWxrzidYu5E=",
+    "last_login": null,
+    "is_superuser": true,
+    "username": "maitre_demo",
+    "first_name": "Maitre",
+    "last_name": "Demo",
+    "email": "maitre@hirfa.tn",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-06-07T20:16:06.946Z",
+    "role": "MAITRE_ARTISAN",
+    "birth_date": null,
+    "region": "NABEUL",
+    "phone": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.customuser",
+  "pk": 3,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$GUEpAldQmGz5bV5IEGZNxE$26o2gIV7gwXOuPvrXOzJlNp+HEVT30+8qmmJM+sDp4g=",
+    "last_login": null,
+    "is_superuser": true,
+    "username": "apprenti_demo",
+    "first_name": "Apprenti",
+    "last_name": "Demo",
+    "email": "apprenti@hirfa.tn",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-06-07T20:16:07.283Z",
+    "role": "APPRENTI",
+    "birth_date": "2007-06-12",
+    "region": "SFAX",
+    "phone": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.customuser",
+  "pk": 73,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$Z3rvZUFwztTsehFuPL2Mr7$sHMKUE4wAq1lMM371BJJoB15AXWj29/HS7DEPLPHi6c=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "m_ben_amor",
+    "first_name": "Slim",
+    "last_name": "Ben Amor",
+    "email": "m_ben_amor@hirfa.tn",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-06-07T21:09:38.615Z",
+    "role": "MAITRE_ARTISAN",
+    "birth_date": null,
+    "region": "NABEUL",
+    "phone": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.customuser",
+  "pk": 74,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$cHNm7nrmMc3C3QDFXettti$zZ1h8EOdTYf7/9Kfof6lxF3khNHAt+ogdtavvk7JkRc=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "m_trabelsi",
+    "first_name": "Faten",
+    "last_name": "Trabelsi",
+    "email": "m_trabelsi@hirfa.tn",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-06-07T21:09:38.948Z",
+    "role": "MAITRE_ARTISAN",
+    "birth_date": null,
+    "region": "KAIROUAN",
+    "phone": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.customuser",
+  "pk": 75,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$WHZbyFHjkFKoCBD5F4AEVy$nmR/VQUMix1RJO5mevoDYfv1k/D9MtQKEkCGtENqh7Y=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "m_gharbi",
+    "first_name": "Mongi",
+    "last_name": "Gharbi",
+    "email": "m_gharbi@hirfa.tn",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-06-07T21:09:39.279Z",
+    "role": "MAITRE_ARTISAN",
+    "birth_date": null,
+    "region": "SFAX",
+    "phone": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.customuser",
+  "pk": 76,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$40epeKJiAQtGD0Pz5IfmHH$NNafB50uwLbah+xTsF9zwF5IsLbWvbrxwI28duVLtqk=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "m_jelassi",
+    "first_name": "Hedi",
+    "last_name": "Jelassi",
+    "email": "m_jelassi@hirfa.tn",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-06-07T21:09:39.605Z",
+    "role": "MAITRE_ARTISAN",
+    "birth_date": null,
+    "region": "GABES",
+    "phone": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.customuser",
+  "pk": 77,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$jarvlXqLdC5EkyZGGWPjN2$PMCH2EgAAXgZGGdatjYvqiq5y7f0hE1xZRyVRlYct5E=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "m_bouzid",
+    "first_name": "Najet",
+    "last_name": "Bouzid",
+    "email": "m_bouzid@hirfa.tn",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-06-07T21:09:39.932Z",
+    "role": "MAITRE_ARTISAN",
+    "birth_date": null,
+    "region": "SOUSSE",
+    "phone": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.customuser",
+  "pk": 78,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$ZVH8PGdHhPeQvbHGknOPZV$zZOdZ2WToH9jYzAB8DXL2iE/iQgK6eBPHomUx+EEnyM=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "m_khelifi",
+    "first_name": "Ridha",
+    "last_name": "Khelifi",
+    "email": "m_khelifi@hirfa.tn",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-06-07T21:09:40.255Z",
+    "role": "MAITRE_ARTISAN",
+    "birth_date": null,
+    "region": "TUNIS",
+    "phone": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.customuser",
+  "pk": 79,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$c4SFrvaqMetVRnitZMxNyV$1RSy8c6EDrbpO+bidh+hjridN8gzSfFCEgNTeIWRybE=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "m_sassi",
+    "first_name": "Leila",
+    "last_name": "Sassi",
+    "email": "m_sassi@hirfa.tn",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-06-07T21:09:40.582Z",
+    "role": "MAITRE_ARTISAN",
+    "birth_date": null,
+    "region": "NABEUL",
+    "phone": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.customuser",
+  "pk": 80,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$0TX4ASNHhd7f2fEoaTzFOR$1pNsaafsJ28qu5u8ebkBeYSS1WOtMTOz+NMN8IJA900=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "m_chaabane",
+    "first_name": "Tahar",
+    "last_name": "Chaabane",
+    "email": "m_chaabane@hirfa.tn",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-06-07T21:09:40.910Z",
+    "role": "MAITRE_ARTISAN",
+    "birth_date": null,
+    "region": "SFAX",
+    "phone": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.customuser",
+  "pk": 81,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$Re288afrap1CsM2cr2eknD$Q8BgWsmy+zJrRcnntKFcXlYFz0TFf7ojooElg7FvK64=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "a_amira",
+    "first_name": "Amira",
+    "last_name": "Saidi",
+    "email": "a_amira@hirfa.tn",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-06-07T21:09:41.238Z",
+    "role": "APPRENTI",
+    "birth_date": "2009-03-03",
+    "region": "NABEUL",
+    "phone": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.customuser",
+  "pk": 82,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$3MtgMbJg6jqML4945k4Yac$cHt5vPs3OUK35pKPAz7IEV87QZJ3dmIE4LgDS1X8dHM=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "a_youssef",
+    "first_name": "Youssef",
+    "last_name": "Mejri",
+    "email": "a_youssef@hirfa.tn",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-06-07T21:09:41.562Z",
+    "role": "APPRENTI",
+    "birth_date": "2007-03-04",
+    "region": "KAIROUAN",
+    "phone": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.customuser",
+  "pk": 83,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$jSIh1Fj4x9mEdweOF2m7A0$4eQfC0I1HxUv3e7TxN2yy4Fx4GStNtu+JRvVPQ+X5wI=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "a_ines",
+    "first_name": "Ines",
+    "last_name": "Hamdi",
+    "email": "a_ines@hirfa.tn",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-06-07T21:09:41.887Z",
+    "role": "APPRENTI",
+    "birth_date": "2005-03-04",
+    "region": "SFAX",
+    "phone": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.customuser",
+  "pk": 84,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$XtbByjOmL269m9TqnLrxUj$7Lkn3ugHi9TzaefFUV2ZGy/r5eIwf0CadBiOxHWmXsU=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "a_bilel",
+    "first_name": "Bilel",
+    "last_name": "Aouadi",
+    "email": "a_bilel@hirfa.tn",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-06-07T21:09:42.215Z",
+    "role": "APPRENTI",
+    "birth_date": "2010-03-03",
+    "region": "GABES",
+    "phone": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.customuser",
+  "pk": 85,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$Mt6Xt6TGjfPGcYcNkeptyH$cD8VAkd1Eli5FeuRct09taEiMy86y1yZlDA970/GQT8=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "a_sara",
+    "first_name": "Sara",
+    "last_name": "Nasri",
+    "email": "a_sara@hirfa.tn",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-06-07T21:09:42.540Z",
+    "role": "APPRENTI",
+    "birth_date": "2003-03-05",
+    "region": "SOUSSE",
+    "phone": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.customuser",
+  "pk": 86,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$PURd9E9ZEUVSlemmVEmN5C$3BLJ9t4NcroyTmB8xlAhtfCOeXaQIKJQZViYnfKGDws=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "a_oussama",
+    "first_name": "Oussama",
+    "last_name": "Ferchichi",
+    "email": "a_oussama@hirfa.tn",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-06-07T21:09:42.865Z",
+    "role": "APPRENTI",
+    "birth_date": "2006-03-04",
+    "region": "TUNIS",
+    "phone": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.customuser",
+  "pk": 87,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$6ZEafTvM4l75pf8GC7xG3u$F0VFc29aC/ZL2M3UNAiD5PZ4FEbCsK8THCnDxETKb7Y=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "a_maryem",
+    "first_name": "Maryem",
+    "last_name": "Belhaj",
+    "email": "a_maryem@hirfa.tn",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-06-07T21:09:43.193Z",
+    "role": "APPRENTI",
+    "birth_date": "2008-03-03",
+    "region": "NABEUL",
+    "phone": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.customuser",
+  "pk": 88,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$PsjAAcNOfh5dAYplZDxPt8$syc1hlxx0uL6xrm0nkybL+HszhY0vk+sBVtG0MlnHbY=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "a_hamza",
+    "first_name": "Hamza",
+    "last_name": "Dridi",
+    "email": "a_hamza@hirfa.tn",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-06-07T21:09:43.519Z",
+    "role": "APPRENTI",
+    "birth_date": "2004-03-04",
+    "region": "SFAX",
+    "phone": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.customuser",
+  "pk": 89,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$DvouQiAEwaYKeLsSBmrBOx$N9d7ijVcfsNAN+QS/KvfdYOF0zK6IqYc/Oic52hy4MU=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "a_nour",
+    "first_name": "Nour",
+    "last_name": "Guesmi",
+    "email": "a_nour@hirfa.tn",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-06-07T21:09:43.843Z",
+    "role": "APPRENTI",
+    "birth_date": "2009-03-03",
+    "region": "KAIROUAN",
+    "phone": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.customuser",
+  "pk": 90,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$bqj4FkZGLqc6dhbRoMyt7u$3owD+CQle0BtrQCLsxsWx3eySvarXqU5Kfe5Pl2SEYw=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "a_aziz",
+    "first_name": "Aziz",
+    "last_name": "Mansour",
+    "email": "a_aziz@hirfa.tn",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-06-07T21:09:44.170Z",
+    "role": "APPRENTI",
+    "birth_date": "2002-03-05",
+    "region": "GABES",
+    "phone": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.customuser",
+  "pk": 91,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$HKncYAS5l7Ab9f25c6d6qX$0rPW63eKTzir/eUhKYHyNxyuMMORa4ES5jFzS7Ps83w=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "a_rania",
+    "first_name": "Rania",
+    "last_name": "Toumi",
+    "email": "a_rania@hirfa.tn",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-06-07T21:09:44.497Z",
+    "role": "APPRENTI",
+    "birth_date": "2007-03-04",
+    "region": "SOUSSE",
+    "phone": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.customuser",
+  "pk": 92,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$swvl5vAAlgDJtX7owbXXCr$CyZLo1SWusI1SHVIbiox6HQdNYfzo+IZQZqcOAZMKzo=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "a_skander",
+    "first_name": "Skander",
+    "last_name": "Riahi",
+    "email": "a_skander@hirfa.tn",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-06-07T21:09:44.822Z",
+    "role": "APPRENTI",
+    "birth_date": "2006-03-04",
+    "region": "TUNIS",
+    "phone": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.customuser",
+  "pk": 93,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$aGxlYqzfRxPLjvwLI1cg4L$YUZjqwX04OG6+D2O6YStNHpVsEqNHKIdAynY/z/Jigc=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "a_emna",
+    "first_name": "Emna",
+    "last_name": "Brahmi",
+    "email": "a_emna@hirfa.tn",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-06-07T21:09:45.147Z",
+    "role": "APPRENTI",
+    "birth_date": "2010-03-03",
+    "region": "NABEUL",
+    "phone": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.customuser",
+  "pk": 94,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$FolPQojhZFerU3quF13nUm$DMG3ivX1CPggE1DI5CUJltrof/9rEL77pD85f8mF3v4=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "a_wael",
+    "first_name": "Wael",
+    "last_name": "Kacem",
+    "email": "a_wael@hirfa.tn",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-06-07T21:09:45.476Z",
+    "role": "APPRENTI",
+    "birth_date": "2005-03-04",
+    "region": "SFAX",
+    "phone": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.customuser",
+  "pk": 95,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$hSykr3ILnmKwHF1APpUVhk$N+s6h4MBGHc6B8SmfS6daWRtyIH++UDsVidWxXVgcks=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "a_dorra",
+    "first_name": "Dorra",
+    "last_name": "Salhi",
+    "email": "a_dorra@hirfa.tn",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-06-07T21:09:45.802Z",
+    "role": "APPRENTI",
+    "birth_date": "2008-03-03",
+    "region": "SOUSSE",
+    "phone": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "catalog.craft",
+  "pk": 19,
+  "fields": {
+    "created_at": "2026-06-07T21:09:38.568Z",
+    "updated_at": "2026-06-07T21:09:38.568Z",
+    "name": "Poterie",
+    "region": "NABEUL",
+    "description": "Metier traditionnel : Poterie (NABEUL).",
+    "risk_level": "MOYEN"
+  }
+},
+{
+  "model": "catalog.craft",
+  "pk": 20,
+  "fields": {
+    "created_at": "2026-06-07T21:09:38.569Z",
+    "updated_at": "2026-06-07T21:09:38.569Z",
+    "name": "Tissage",
+    "region": "KAIROUAN",
+    "description": "Metier traditionnel : Tissage (KAIROUAN).",
+    "risk_level": "FAIBLE"
+  }
+},
+{
+  "model": "catalog.craft",
+  "pk": 21,
+  "fields": {
+    "created_at": "2026-06-07T21:09:38.569Z",
+    "updated_at": "2026-06-07T21:09:38.569Z",
+    "name": "Ferronnerie",
+    "region": "SFAX",
+    "description": "Metier traditionnel : Ferronnerie (SFAX).",
+    "risk_level": "ELEVE"
+  }
+},
+{
+  "model": "catalog.craft",
+  "pk": 22,
+  "fields": {
+    "created_at": "2026-06-07T21:09:38.570Z",
+    "updated_at": "2026-06-07T21:09:38.570Z",
+    "name": "Vannerie",
+    "region": "GABES",
+    "description": "Metier traditionnel : Vannerie (GABES).",
+    "risk_level": "FAIBLE"
+  }
+},
+{
+  "model": "catalog.craft",
+  "pk": 23,
+  "fields": {
+    "created_at": "2026-06-07T21:09:38.570Z",
+    "updated_at": "2026-06-07T21:09:38.570Z",
+    "name": "Mosaique",
+    "region": "SOUSSE",
+    "description": "Metier traditionnel : Mosaique (SOUSSE).",
+    "risk_level": "MOYEN"
+  }
+},
+{
+  "model": "catalog.craft",
+  "pk": 24,
+  "fields": {
+    "created_at": "2026-06-07T21:09:38.571Z",
+    "updated_at": "2026-06-07T21:09:38.571Z",
+    "name": "Maroquinerie",
+    "region": "TUNIS",
+    "description": "Metier traditionnel : Maroquinerie (TUNIS).",
+    "risk_level": "FAIBLE"
+  }
+},
+{
+  "model": "catalog.skill",
+  "pk": 76,
+  "fields": {
+    "created_at": "2026-06-07T21:09:38.571Z",
+    "updated_at": "2026-06-07T21:09:38.571Z",
+    "name": "Preparation de l'argile",
+    "craft": 19,
+    "level": "DEBUTANT",
+    "prerequisites": []
+  }
+},
+{
+  "model": "catalog.skill",
+  "pk": 77,
+  "fields": {
+    "created_at": "2026-06-07T21:09:38.572Z",
+    "updated_at": "2026-06-07T21:09:38.572Z",
+    "name": "Tournage de base",
+    "craft": 19,
+    "level": "DEBUTANT",
+    "prerequisites": [
+      76
+    ]
+  }
+},
+{
+  "model": "catalog.skill",
+  "pk": 78,
+  "fields": {
+    "created_at": "2026-06-07T21:09:38.572Z",
+    "updated_at": "2026-06-07T21:09:38.572Z",
+    "name": "Tournage avance",
+    "craft": 19,
+    "level": "INTERMEDIAIRE",
+    "prerequisites": [
+      77
+    ]
+  }
+},
+{
+  "model": "catalog.skill",
+  "pk": 79,
+  "fields": {
+    "created_at": "2026-06-07T21:09:38.572Z",
+    "updated_at": "2026-06-07T21:09:38.572Z",
+    "name": "Emaillage",
+    "craft": 19,
+    "level": "INTERMEDIAIRE",
+    "prerequisites": [
+      77
+    ]
+  }
+},
+{
+  "model": "catalog.skill",
+  "pk": 80,
+  "fields": {
+    "created_at": "2026-06-07T21:09:38.573Z",
+    "updated_at": "2026-06-07T21:09:38.573Z",
+    "name": "Cuisson au four traditionnel",
+    "craft": 19,
+    "level": "AVANCE",
+    "prerequisites": [
+      79,
+      78
+    ]
+  }
+},
+{
+  "model": "catalog.skill",
+  "pk": 81,
+  "fields": {
+    "created_at": "2026-06-07T21:09:38.573Z",
+    "updated_at": "2026-06-07T21:09:38.573Z",
+    "name": "Cardage de la laine",
+    "craft": 20,
+    "level": "DEBUTANT",
+    "prerequisites": []
+  }
+},
+{
+  "model": "catalog.skill",
+  "pk": 82,
+  "fields": {
+    "created_at": "2026-06-07T21:09:38.574Z",
+    "updated_at": "2026-06-07T21:09:38.574Z",
+    "name": "Montage du metier",
+    "craft": 20,
+    "level": "DEBUTANT",
+    "prerequisites": [
+      81
+    ]
+  }
+},
+{
+  "model": "catalog.skill",
+  "pk": 83,
+  "fields": {
+    "created_at": "2026-06-07T21:09:38.574Z",
+    "updated_at": "2026-06-07T21:09:38.574Z",
+    "name": "Tissage de motifs",
+    "craft": 20,
+    "level": "INTERMEDIAIRE",
+    "prerequisites": [
+      82
+    ]
+  }
+},
+{
+  "model": "catalog.skill",
+  "pk": 84,
+  "fields": {
+    "created_at": "2026-06-07T21:09:38.574Z",
+    "updated_at": "2026-06-07T21:09:38.574Z",
+    "name": "Teinture naturelle",
+    "craft": 20,
+    "level": "AVANCE",
+    "prerequisites": [
+      83
+    ]
+  }
+},
+{
+  "model": "catalog.skill",
+  "pk": 85,
+  "fields": {
+    "created_at": "2026-06-07T21:09:38.575Z",
+    "updated_at": "2026-06-07T21:09:38.575Z",
+    "name": "Securite atelier",
+    "craft": 21,
+    "level": "DEBUTANT",
+    "prerequisites": []
+  }
+},
+{
+  "model": "catalog.skill",
+  "pk": 86,
+  "fields": {
+    "created_at": "2026-06-07T21:09:38.575Z",
+    "updated_at": "2026-06-07T21:09:38.575Z",
+    "name": "Forge a chaud",
+    "craft": 21,
+    "level": "DEBUTANT",
+    "prerequisites": [
+      85
+    ]
+  }
+},
+{
+  "model": "catalog.skill",
+  "pk": 87,
+  "fields": {
+    "created_at": "2026-06-07T21:09:38.576Z",
+    "updated_at": "2026-06-07T21:09:38.576Z",
+    "name": "Soudure",
+    "craft": 21,
+    "level": "INTERMEDIAIRE",
+    "prerequisites": [
+      86
+    ]
+  }
+},
+{
+  "model": "catalog.skill",
+  "pk": 88,
+  "fields": {
+    "created_at": "2026-06-07T21:09:38.576Z",
+    "updated_at": "2026-06-07T21:09:38.576Z",
+    "name": "Ferronnerie decorative",
+    "craft": 21,
+    "level": "INTERMEDIAIRE",
+    "prerequisites": [
+      87
+    ]
+  }
+},
+{
+  "model": "catalog.skill",
+  "pk": 89,
+  "fields": {
+    "created_at": "2026-06-07T21:09:38.577Z",
+    "updated_at": "2026-06-07T21:09:38.577Z",
+    "name": "Restauration de pieces anciennes",
+    "craft": 21,
+    "level": "AVANCE",
+    "prerequisites": [
+      88
+    ]
+  }
+},
+{
+  "model": "catalog.skill",
+  "pk": 90,
+  "fields": {
+    "created_at": "2026-06-07T21:09:38.577Z",
+    "updated_at": "2026-06-07T21:09:38.577Z",
+    "name": "Recolte et sechage",
+    "craft": 22,
+    "level": "DEBUTANT",
+    "prerequisites": []
+  }
+},
+{
+  "model": "catalog.skill",
+  "pk": 91,
+  "fields": {
+    "created_at": "2026-06-07T21:09:38.578Z",
+    "updated_at": "2026-06-07T21:09:38.578Z",
+    "name": "Tressage simple",
+    "craft": 22,
+    "level": "DEBUTANT",
+    "prerequisites": [
+      90
+    ]
+  }
+},
+{
+  "model": "catalog.skill",
+  "pk": 92,
+  "fields": {
+    "created_at": "2026-06-07T21:09:38.578Z",
+    "updated_at": "2026-06-07T21:09:38.578Z",
+    "name": "Tressage de paniers",
+    "craft": 22,
+    "level": "INTERMEDIAIRE",
+    "prerequisites": [
+      91
+    ]
+  }
+},
+{
+  "model": "catalog.skill",
+  "pk": 93,
+  "fields": {
+    "created_at": "2026-06-07T21:09:38.578Z",
+    "updated_at": "2026-06-07T21:09:38.578Z",
+    "name": "Decoupe des tesselles",
+    "craft": 23,
+    "level": "DEBUTANT",
+    "prerequisites": []
+  }
+},
+{
+  "model": "catalog.skill",
+  "pk": 94,
+  "fields": {
+    "created_at": "2026-06-07T21:09:38.579Z",
+    "updated_at": "2026-06-07T21:09:38.579Z",
+    "name": "Composition geometrique",
+    "craft": 23,
+    "level": "INTERMEDIAIRE",
+    "prerequisites": [
+      93
+    ]
+  }
+},
+{
+  "model": "catalog.skill",
+  "pk": 95,
+  "fields": {
+    "created_at": "2026-06-07T21:09:38.579Z",
+    "updated_at": "2026-06-07T21:09:38.579Z",
+    "name": "Pose sur support",
+    "craft": 23,
+    "level": "INTERMEDIAIRE",
+    "prerequisites": [
+      93
+    ]
+  }
+},
+{
+  "model": "catalog.skill",
+  "pk": 96,
+  "fields": {
+    "created_at": "2026-06-07T21:09:38.579Z",
+    "updated_at": "2026-06-07T21:09:38.580Z",
+    "name": "Restauration de mosaiques",
+    "craft": 23,
+    "level": "AVANCE",
+    "prerequisites": [
+      94,
+      95
+    ]
+  }
+},
+{
+  "model": "catalog.skill",
+  "pk": 97,
+  "fields": {
+    "created_at": "2026-06-07T21:09:38.580Z",
+    "updated_at": "2026-06-07T21:09:38.580Z",
+    "name": "Choix et coupe du cuir",
+    "craft": 24,
+    "level": "DEBUTANT",
+    "prerequisites": []
+  }
+},
+{
+  "model": "catalog.skill",
+  "pk": 98,
+  "fields": {
+    "created_at": "2026-06-07T21:09:38.580Z",
+    "updated_at": "2026-06-07T21:09:38.580Z",
+    "name": "Couture a la main",
+    "craft": 24,
+    "level": "DEBUTANT",
+    "prerequisites": [
+      97
+    ]
+  }
+},
+{
+  "model": "catalog.skill",
+  "pk": 99,
+  "fields": {
+    "created_at": "2026-06-07T21:09:38.581Z",
+    "updated_at": "2026-06-07T21:09:38.581Z",
+    "name": "Teinture et finition",
+    "craft": 24,
+    "level": "INTERMEDIAIRE",
+    "prerequisites": [
+      98
+    ]
+  }
+},
+{
+  "model": "catalog.skill",
+  "pk": 100,
+  "fields": {
+    "created_at": "2026-06-07T21:09:38.581Z",
+    "updated_at": "2026-06-07T21:09:38.581Z",
+    "name": "Maroquinerie fine",
+    "craft": 24,
+    "level": "AVANCE",
+    "prerequisites": [
+      99
+    ]
+  }
+},
+{
+  "model": "skills.apprentice",
+  "pk": 46,
+  "fields": {
+    "created_at": "2026-06-07T21:09:41.561Z",
+    "updated_at": "2026-06-07T21:09:41.561Z",
+    "user": 81,
+    "region": "NABEUL",
+    "bio": "Apprenti(e) en region NABEUL."
+  }
+},
+{
+  "model": "skills.apprentice",
+  "pk": 47,
+  "fields": {
+    "created_at": "2026-06-07T21:09:41.887Z",
+    "updated_at": "2026-06-07T21:09:41.887Z",
+    "user": 82,
+    "region": "KAIROUAN",
+    "bio": "Apprenti(e) en region KAIROUAN."
+  }
+},
+{
+  "model": "skills.apprentice",
+  "pk": 48,
+  "fields": {
+    "created_at": "2026-06-07T21:09:42.215Z",
+    "updated_at": "2026-06-07T21:09:42.215Z",
+    "user": 83,
+    "region": "SFAX",
+    "bio": "Apprenti(e) en region SFAX."
+  }
+},
+{
+  "model": "skills.apprentice",
+  "pk": 49,
+  "fields": {
+    "created_at": "2026-06-07T21:09:42.539Z",
+    "updated_at": "2026-06-07T21:09:42.539Z",
+    "user": 84,
+    "region": "GABES",
+    "bio": "Apprenti(e) en region GABES."
+  }
+},
+{
+  "model": "skills.apprentice",
+  "pk": 50,
+  "fields": {
+    "created_at": "2026-06-07T21:09:42.864Z",
+    "updated_at": "2026-06-07T21:09:42.865Z",
+    "user": 85,
+    "region": "SOUSSE",
+    "bio": "Apprenti(e) en region SOUSSE."
+  }
+},
+{
+  "model": "skills.apprentice",
+  "pk": 51,
+  "fields": {
+    "created_at": "2026-06-07T21:09:43.193Z",
+    "updated_at": "2026-06-07T21:09:43.193Z",
+    "user": 86,
+    "region": "TUNIS",
+    "bio": "Apprenti(e) en region TUNIS."
+  }
+},
+{
+  "model": "skills.apprentice",
+  "pk": 52,
+  "fields": {
+    "created_at": "2026-06-07T21:09:43.519Z",
+    "updated_at": "2026-06-07T21:09:43.519Z",
+    "user": 87,
+    "region": "NABEUL",
+    "bio": "Apprenti(e) en region NABEUL."
+  }
+},
+{
+  "model": "skills.apprentice",
+  "pk": 53,
+  "fields": {
+    "created_at": "2026-06-07T21:09:43.843Z",
+    "updated_at": "2026-06-07T21:09:43.843Z",
+    "user": 88,
+    "region": "SFAX",
+    "bio": "Apprenti(e) en region SFAX."
+  }
+},
+{
+  "model": "skills.apprentice",
+  "pk": 54,
+  "fields": {
+    "created_at": "2026-06-07T21:09:44.169Z",
+    "updated_at": "2026-06-07T21:09:44.169Z",
+    "user": 89,
+    "region": "KAIROUAN",
+    "bio": "Apprenti(e) en region KAIROUAN."
+  }
+},
+{
+  "model": "skills.apprentice",
+  "pk": 55,
+  "fields": {
+    "created_at": "2026-06-07T21:09:44.497Z",
+    "updated_at": "2026-06-07T21:09:44.497Z",
+    "user": 90,
+    "region": "GABES",
+    "bio": "Apprenti(e) en region GABES."
+  }
+},
+{
+  "model": "skills.apprentice",
+  "pk": 56,
+  "fields": {
+    "created_at": "2026-06-07T21:09:44.821Z",
+    "updated_at": "2026-06-07T21:09:44.821Z",
+    "user": 91,
+    "region": "SOUSSE",
+    "bio": "Apprenti(e) en region SOUSSE."
+  }
+},
+{
+  "model": "skills.apprentice",
+  "pk": 57,
+  "fields": {
+    "created_at": "2026-06-07T21:09:45.146Z",
+    "updated_at": "2026-06-07T21:09:45.146Z",
+    "user": 92,
+    "region": "TUNIS",
+    "bio": "Apprenti(e) en region TUNIS."
+  }
+},
+{
+  "model": "skills.apprentice",
+  "pk": 58,
+  "fields": {
+    "created_at": "2026-06-07T21:09:45.476Z",
+    "updated_at": "2026-06-07T21:09:45.476Z",
+    "user": 93,
+    "region": "NABEUL",
+    "bio": "Apprenti(e) en region NABEUL."
+  }
+},
+{
+  "model": "skills.apprentice",
+  "pk": 59,
+  "fields": {
+    "created_at": "2026-06-07T21:09:45.801Z",
+    "updated_at": "2026-06-07T21:09:45.801Z",
+    "user": 94,
+    "region": "SFAX",
+    "bio": "Apprenti(e) en region SFAX."
+  }
+},
+{
+  "model": "skills.apprentice",
+  "pk": 60,
+  "fields": {
+    "created_at": "2026-06-07T21:09:46.131Z",
+    "updated_at": "2026-06-07T21:09:46.131Z",
+    "user": 95,
+    "region": "SOUSSE",
+    "bio": "Apprenti(e) en region SOUSSE."
+  }
+},
+{
+  "model": "skills.master",
+  "pk": 25,
+  "fields": {
+    "created_at": "2026-06-07T21:09:38.947Z",
+    "updated_at": "2026-06-07T21:09:38.947Z",
+    "user": 73,
+    "region": "NABEUL",
+    "available_slots": 3,
+    "years_experience": 22,
+    "crafts": [
+      19
+    ]
+  }
+},
+{
+  "model": "skills.master",
+  "pk": 26,
+  "fields": {
+    "created_at": "2026-06-07T21:09:39.278Z",
+    "updated_at": "2026-06-07T21:09:39.278Z",
+    "user": 74,
+    "region": "KAIROUAN",
+    "available_slots": 2,
+    "years_experience": 18,
+    "crafts": [
+      20
+    ]
+  }
+},
+{
+  "model": "skills.master",
+  "pk": 27,
+  "fields": {
+    "created_at": "2026-06-07T21:09:39.604Z",
+    "updated_at": "2026-06-07T21:09:39.604Z",
+    "user": 75,
+    "region": "SFAX",
+    "available_slots": 2,
+    "years_experience": 30,
+    "crafts": [
+      21
+    ]
+  }
+},
+{
+  "model": "skills.master",
+  "pk": 28,
+  "fields": {
+    "created_at": "2026-06-07T21:09:39.931Z",
+    "updated_at": "2026-06-07T21:09:39.931Z",
+    "user": 76,
+    "region": "GABES",
+    "available_slots": 4,
+    "years_experience": 12,
+    "crafts": [
+      22
+    ]
+  }
+},
+{
+  "model": "skills.master",
+  "pk": 29,
+  "fields": {
+    "created_at": "2026-06-07T21:09:40.254Z",
+    "updated_at": "2026-06-07T21:09:40.254Z",
+    "user": 77,
+    "region": "SOUSSE",
+    "available_slots": 3,
+    "years_experience": 15,
+    "crafts": [
+      23
+    ]
+  }
+},
+{
+  "model": "skills.master",
+  "pk": 30,
+  "fields": {
+    "created_at": "2026-06-07T21:09:40.581Z",
+    "updated_at": "2026-06-07T21:09:40.581Z",
+    "user": 78,
+    "region": "TUNIS",
+    "available_slots": 2,
+    "years_experience": 20,
+    "crafts": [
+      24
+    ]
+  }
+},
+{
+  "model": "skills.master",
+  "pk": 31,
+  "fields": {
+    "created_at": "2026-06-07T21:09:40.909Z",
+    "updated_at": "2026-06-07T21:09:40.909Z",
+    "user": 79,
+    "region": "NABEUL",
+    "available_slots": 1,
+    "years_experience": 25,
+    "crafts": [
+      23,
+      19
+    ]
+  }
+},
+{
+  "model": "skills.master",
+  "pk": 32,
+  "fields": {
+    "created_at": "2026-06-07T21:09:41.237Z",
+    "updated_at": "2026-06-07T21:09:41.237Z",
+    "user": 80,
+    "region": "SFAX",
+    "available_slots": 2,
+    "years_experience": 28,
+    "crafts": [
+      21,
+      22
+    ]
+  }
+},
+{
+  "model": "skills.skillacquisition",
+  "pk": 28,
+  "fields": {
+    "created_at": "2026-06-07T21:09:46.132Z",
+    "updated_at": "2026-06-07T21:09:46.132Z",
+    "apprentice": 46,
+    "skill": 76,
+    "acquired_on": "2026-05-08",
+    "validated_by": 1
+  }
+},
+{
+  "model": "skills.skillacquisition",
+  "pk": 29,
+  "fields": {
+    "created_at": "2026-06-07T21:09:46.133Z",
+    "updated_at": "2026-06-07T21:09:46.133Z",
+    "apprentice": 47,
+    "skill": 77,
+    "acquired_on": "2026-05-08",
+    "validated_by": 1
+  }
+},
+{
+  "model": "skills.skillacquisition",
+  "pk": 30,
+  "fields": {
+    "created_at": "2026-06-07T21:09:46.133Z",
+    "updated_at": "2026-06-07T21:09:46.133Z",
+    "apprentice": 48,
+    "skill": 81,
+    "acquired_on": "2026-05-08",
+    "validated_by": 1
+  }
+},
+{
+  "model": "skills.skillacquisition",
+  "pk": 31,
+  "fields": {
+    "created_at": "2026-06-07T21:09:46.134Z",
+    "updated_at": "2026-06-07T21:09:46.134Z",
+    "apprentice": 49,
+    "skill": 82,
+    "acquired_on": "2026-05-08",
+    "validated_by": 1
+  }
+},
+{
+  "model": "skills.skillacquisition",
+  "pk": 32,
+  "fields": {
+    "created_at": "2026-06-07T21:09:46.134Z",
+    "updated_at": "2026-06-07T21:09:46.134Z",
+    "apprentice": 50,
+    "skill": 85,
+    "acquired_on": "2026-05-08",
+    "validated_by": 1
+  }
+},
+{
+  "model": "skills.skillacquisition",
+  "pk": 33,
+  "fields": {
+    "created_at": "2026-06-07T21:09:46.135Z",
+    "updated_at": "2026-06-07T21:09:46.135Z",
+    "apprentice": 51,
+    "skill": 86,
+    "acquired_on": "2026-05-08",
+    "validated_by": 1
+  }
+},
+{
+  "model": "skills.skillacquisition",
+  "pk": 34,
+  "fields": {
+    "created_at": "2026-06-07T21:09:46.144Z",
+    "updated_at": "2026-06-07T21:09:46.144Z",
+    "apprentice": 46,
+    "skill": 80,
+    "acquired_on": "2026-06-07",
+    "validated_by": 1
+  }
+},
+{
+  "model": "skills.skillacquisition",
+  "pk": 35,
+  "fields": {
+    "created_at": "2026-06-07T21:09:46.145Z",
+    "updated_at": "2026-06-07T21:09:46.145Z",
+    "apprentice": 46,
+    "skill": 79,
+    "acquired_on": "2026-06-07",
+    "validated_by": 1
+  }
+},
+{
+  "model": "skills.skillacquisition",
+  "pk": 36,
+  "fields": {
+    "created_at": "2026-06-07T21:09:46.155Z",
+    "updated_at": "2026-06-07T21:09:46.155Z",
+    "apprentice": 47,
+    "skill": 81,
+    "acquired_on": "2026-06-07",
+    "validated_by": 1
+  }
+},
+{
+  "model": "mentorship.mentorship",
+  "pk": 19,
+  "fields": {
+    "created_at": "2026-06-07T21:09:46.135Z",
+    "updated_at": "2026-06-07T21:09:46.147Z",
+    "apprentice": 46,
+    "master": 25,
+    "craft": 19,
+    "state": "CERTIFIEE",
+    "start_date": "2026-06-07",
+    "end_date": "2026-06-07",
+    "total_hours": "120.0"
+  }
+},
+{
+  "model": "mentorship.mentorship",
+  "pk": 20,
+  "fields": {
+    "created_at": "2026-06-07T21:09:46.148Z",
+    "updated_at": "2026-06-07T21:09:46.154Z",
+    "apprentice": 47,
+    "master": 26,
+    "craft": 20,
+    "state": "ACTIVE",
+    "start_date": "2026-06-07",
+    "end_date": null,
+    "total_hours": "45.0"
+  }
+},
+{
+  "model": "mentorship.mentorship",
+  "pk": 21,
+  "fields": {
+    "created_at": "2026-06-07T21:09:46.155Z",
+    "updated_at": "2026-06-07T21:09:46.160Z",
+    "apprentice": 48,
+    "master": 27,
+    "craft": 21,
+    "state": "SUSPENDUE",
+    "start_date": "2026-06-07",
+    "end_date": null,
+    "total_hours": "30.0"
+  }
+},
+{
+  "model": "mentorship.mentorship",
+  "pk": 22,
+  "fields": {
+    "created_at": "2026-06-07T21:09:46.160Z",
+    "updated_at": "2026-06-07T21:09:46.160Z",
+    "apprentice": 49,
+    "master": 28,
+    "craft": 22,
+    "state": "DEMANDE",
+    "start_date": null,
+    "end_date": null,
+    "total_hours": "0.0"
+  }
+},
+{
+  "model": "mentorship.mentorship",
+  "pk": 23,
+  "fields": {
+    "created_at": "2026-06-07T21:09:46.160Z",
+    "updated_at": "2026-06-07T21:09:46.161Z",
+    "apprentice": 50,
+    "master": 29,
+    "craft": 23,
+    "state": "EN_REVUE",
+    "start_date": null,
+    "end_date": null,
+    "total_hours": "0.0"
+  }
+},
+{
+  "model": "mentorship.mentorship",
+  "pk": 24,
+  "fields": {
+    "created_at": "2026-06-07T21:09:46.161Z",
+    "updated_at": "2026-06-07T21:09:46.163Z",
+    "apprentice": 51,
+    "master": 30,
+    "craft": 24,
+    "state": "ACTIVE",
+    "start_date": "2026-06-07",
+    "end_date": null,
+    "total_hours": "10.0"
+  }
+},
+{
+  "model": "mentorship.mentorshipevent",
+  "pk": 5,
+  "fields": {
+    "created_at": "2026-06-07T21:09:46.155Z",
+    "updated_at": "2026-06-07T21:09:46.155Z",
+    "mentorship": 20,
+    "event_type": "EVALUATION",
+    "date": "2026-06-02T21:09:46.135Z",
+    "content": "Evaluation intermediaire : bonne progression.",
+    "created_by": 1,
+    "immutable_hash": "05512bb67de36caa6f96016dd7139de8529cc3839c667e8d317235ecba5a0769"
+  }
+},
+{
+  "model": "mentorship.mentorshiprequest",
+  "pk": 7,
+  "fields": {
+    "created_at": "2026-06-07T21:09:46.164Z",
+    "updated_at": "2026-06-07T21:09:46.164Z",
+    "apprentice": 52,
+    "craft": 19,
+    "region": "NABEUL",
+    "availability": "Week-ends",
+    "status": "OUVERTE",
+    "resulting_mentorship": null,
+    "decided_by": null,
+    "decision_reason": "",
+    "decision_is_override": false
+  }
+},
+{
+  "model": "mentorship.mentorshiprequest",
+  "pk": 8,
+  "fields": {
+    "created_at": "2026-06-07T21:09:46.170Z",
+    "updated_at": "2026-06-07T21:09:46.170Z",
+    "apprentice": 53,
+    "craft": 21,
+    "region": "SFAX",
+    "availability": "Week-ends",
+    "status": "OUVERTE",
+    "resulting_mentorship": null,
+    "decided_by": null,
+    "decision_reason": "",
+    "decision_is_override": false
+  }
+},
+{
+  "model": "mentorship.matchingrecommendation",
+  "pk": 13,
+  "fields": {
+    "created_at": "2026-06-07T21:09:46.169Z",
+    "updated_at": "2026-06-07T21:09:46.169Z",
+    "request": 7,
+    "master": 25,
+    "score": "100.00",
+    "rank": 1,
+    "distance_km": 0.0,
+    "explanation": "Score 100.00/100 pour Slim Ben Amor :\n  - Couverture competences (60%) (+60.0) : 5/5 competence(s) manquante(s) couverte(s) par le maitre.\n  - Proximite geographique (25%) (+25.0) : Distance Nabeul -> Nabeul = 0.0 km (seuil 150 km).\n  - Disponibilite (15%) (+15.0) : 3 place(s) disponible(s).\n  Competences couvertes : Tournage de base, Preparation de l'argile, Tournage avance, Emaillage, Cuisson au four traditionnel.\n  Competences non couvertes : aucune.",
+    "rule_breakdown": [
+      {
+        "rule": "Couverture competences (60%)",
+        "points": 60.0,
+        "detail": "5/5 competence(s) manquante(s) couverte(s) par le maitre."
+      },
+      {
+        "rule": "Proximite geographique (25%)",
+        "points": 25.0,
+        "detail": "Distance Nabeul -> Nabeul = 0.0 km (seuil 150 km)."
+      },
+      {
+        "rule": "Disponibilite (15%)",
+        "points": 15.0,
+        "detail": "3 place(s) disponible(s)."
+      }
+    ],
+    "covered_skills": [
+      "Tournage de base",
+      "Preparation de l'argile",
+      "Tournage avance",
+      "Emaillage",
+      "Cuisson au four traditionnel"
+    ],
+    "uncovered_skills": []
+  }
+},
+{
+  "model": "mentorship.matchingrecommendation",
+  "pk": 14,
+  "fields": {
+    "created_at": "2026-06-07T21:09:46.169Z",
+    "updated_at": "2026-06-07T21:09:46.169Z",
+    "request": 7,
+    "master": 31,
+    "score": "90.00",
+    "rank": 2,
+    "distance_km": 0.0,
+    "explanation": "Score 90.00/100 pour Leila Sassi :\n  - Couverture competences (60%) (+60.0) : 5/5 competence(s) manquante(s) couverte(s) par le maitre.\n  - Proximite geographique (25%) (+25.0) : Distance Nabeul -> Nabeul = 0.0 km (seuil 150 km).\n  - Disponibilite (15%) (+5.0) : 1 place(s) disponible(s).\n  Competences couvertes : Tournage de base, Preparation de l'argile, Tournage avance, Emaillage, Cuisson au four traditionnel.\n  Competences non couvertes : aucune.",
+    "rule_breakdown": [
+      {
+        "rule": "Couverture competences (60%)",
+        "points": 60.0,
+        "detail": "5/5 competence(s) manquante(s) couverte(s) par le maitre."
+      },
+      {
+        "rule": "Proximite geographique (25%)",
+        "points": 25.0,
+        "detail": "Distance Nabeul -> Nabeul = 0.0 km (seuil 150 km)."
+      },
+      {
+        "rule": "Disponibilite (15%)",
+        "points": 5.0,
+        "detail": "1 place(s) disponible(s)."
+      }
+    ],
+    "covered_skills": [
+      "Tournage de base",
+      "Preparation de l'argile",
+      "Tournage avance",
+      "Emaillage",
+      "Cuisson au four traditionnel"
+    ],
+    "uncovered_skills": []
+  }
+},
+{
+  "model": "mentorship.matchingrecommendation",
+  "pk": 15,
+  "fields": {
+    "created_at": "2026-06-07T21:09:46.174Z",
+    "updated_at": "2026-06-07T21:09:46.174Z",
+    "request": 8,
+    "master": 32,
+    "score": "95.00",
+    "rank": 1,
+    "distance_km": 0.0,
+    "explanation": "Score 95.00/100 pour Tahar Chaabane :\n  - Couverture competences (60%) (+60.0) : 5/5 competence(s) manquante(s) couverte(s) par le maitre.\n  - Proximite geographique (25%) (+25.0) : Distance Sfax -> Sfax = 0.0 km (seuil 150 km).\n  - Disponibilite (15%) (+10.0) : 2 place(s) disponible(s).\n  Competences couvertes : Soudure, Forge a chaud, Securite atelier, Restauration de pieces anciennes, Ferronnerie decorative.\n  Competences non couvertes : aucune.",
+    "rule_breakdown": [
+      {
+        "rule": "Couverture competences (60%)",
+        "points": 60.0,
+        "detail": "5/5 competence(s) manquante(s) couverte(s) par le maitre."
+      },
+      {
+        "rule": "Proximite geographique (25%)",
+        "points": 25.0,
+        "detail": "Distance Sfax -> Sfax = 0.0 km (seuil 150 km)."
+      },
+      {
+        "rule": "Disponibilite (15%)",
+        "points": 10.0,
+        "detail": "2 place(s) disponible(s)."
+      }
+    ],
+    "covered_skills": [
+      "Soudure",
+      "Forge a chaud",
+      "Securite atelier",
+      "Restauration de pieces anciennes",
+      "Ferronnerie decorative"
+    ],
+    "uncovered_skills": []
+  }
+},
+{
+  "model": "mentorship.matchingrecommendation",
+  "pk": 16,
+  "fields": {
+    "created_at": "2026-06-07T21:09:46.175Z",
+    "updated_at": "2026-06-07T21:09:46.175Z",
+    "request": 8,
+    "master": 27,
+    "score": "95.00",
+    "rank": 2,
+    "distance_km": 0.0,
+    "explanation": "Score 95.00/100 pour Mongi Gharbi :\n  - Couverture competences (60%) (+60.0) : 5/5 competence(s) manquante(s) couverte(s) par le maitre.\n  - Proximite geographique (25%) (+25.0) : Distance Sfax -> Sfax = 0.0 km (seuil 150 km).\n  - Disponibilite (15%) (+10.0) : 2 place(s) disponible(s).\n  Competences couvertes : Soudure, Forge a chaud, Securite atelier, Restauration de pieces anciennes, Ferronnerie decorative.\n  Competences non couvertes : aucune.",
+    "rule_breakdown": [
+      {
+        "rule": "Couverture competences (60%)",
+        "points": 60.0,
+        "detail": "5/5 competence(s) manquante(s) couverte(s) par le maitre."
+      },
+      {
+        "rule": "Proximite geographique (25%)",
+        "points": 25.0,
+        "detail": "Distance Sfax -> Sfax = 0.0 km (seuil 150 km)."
+      },
+      {
+        "rule": "Disponibilite (15%)",
+        "points": 10.0,
+        "detail": "2 place(s) disponible(s)."
+      }
+    ],
+    "covered_skills": [
+      "Soudure",
+      "Forge a chaud",
+      "Securite atelier",
+      "Restauration de pieces anciennes",
+      "Ferronnerie decorative"
+    ],
+    "uncovered_skills": []
+  }
+},
+{
+  "model": "mentorship.session",
+  "pk": 28,
+  "fields": {
+    "created_at": "2026-06-07T21:09:46.138Z",
+    "updated_at": "2026-06-07T21:09:46.138Z",
+    "mentorship": 19,
+    "date": "2026-03-29",
+    "hours": "40.0",
+    "notes": "Session de demonstration.",
+    "created_by": 1,
+    "skills_worked": [
+      80,
+      79
+    ]
+  }
+},
+{
+  "model": "mentorship.session",
+  "pk": 29,
+  "fields": {
+    "created_at": "2026-06-07T21:09:46.140Z",
+    "updated_at": "2026-06-07T21:09:46.140Z",
+    "mentorship": 19,
+    "date": "2026-04-18",
+    "hours": "40.0",
+    "notes": "Session de demonstration.",
+    "created_by": 1,
+    "skills_worked": [
+      80,
+      79
+    ]
+  }
+},
+{
+  "model": "mentorship.session",
+  "pk": 30,
+  "fields": {
+    "created_at": "2026-06-07T21:09:46.142Z",
+    "updated_at": "2026-06-07T21:09:46.142Z",
+    "mentorship": 19,
+    "date": "2026-05-08",
+    "hours": "40.0",
+    "notes": "Session de demonstration.",
+    "created_by": 1,
+    "skills_worked": [
+      80,
+      79
+    ]
+  }
+},
+{
+  "model": "mentorship.session",
+  "pk": 31,
+  "fields": {
+    "created_at": "2026-06-07T21:09:46.149Z",
+    "updated_at": "2026-06-07T21:09:46.149Z",
+    "mentorship": 20,
+    "date": "2026-05-18",
+    "hours": "15.0",
+    "notes": "Session de demonstration.",
+    "created_by": 1,
+    "skills_worked": [
+      81,
+      82
+    ]
+  }
+},
+{
+  "model": "mentorship.session",
+  "pk": 32,
+  "fields": {
+    "created_at": "2026-06-07T21:09:46.151Z",
+    "updated_at": "2026-06-07T21:09:46.151Z",
+    "mentorship": 20,
+    "date": "2026-05-28",
+    "hours": "15.0",
+    "notes": "Session de demonstration.",
+    "created_by": 1,
+    "skills_worked": [
+      81,
+      82
+    ]
+  }
+},
+{
+  "model": "mentorship.session",
+  "pk": 33,
+  "fields": {
+    "created_at": "2026-06-07T21:09:46.153Z",
+    "updated_at": "2026-06-07T21:09:46.153Z",
+    "mentorship": 20,
+    "date": "2026-06-04",
+    "hours": "15.0",
+    "notes": "Session de demonstration.",
+    "created_by": 1,
+    "skills_worked": [
+      81,
+      82
+    ]
+  }
+},
+{
+  "model": "mentorship.session",
+  "pk": 34,
+  "fields": {
+    "created_at": "2026-06-07T21:09:46.157Z",
+    "updated_at": "2026-06-07T21:09:46.157Z",
+    "mentorship": 21,
+    "date": "2026-04-28",
+    "hours": "15.0",
+    "notes": "Session de demonstration.",
+    "created_by": 1,
+    "skills_worked": [
+      88,
+      86
+    ]
+  }
+},
+{
+  "model": "mentorship.session",
+  "pk": 35,
+  "fields": {
+    "created_at": "2026-06-07T21:09:46.158Z",
+    "updated_at": "2026-06-07T21:09:46.158Z",
+    "mentorship": 21,
+    "date": "2026-05-03",
+    "hours": "15.0",
+    "notes": "Session de demonstration.",
+    "created_by": 1,
+    "skills_worked": [
+      88,
+      86
+    ]
+  }
+},
+{
+  "model": "mentorship.session",
+  "pk": 36,
+  "fields": {
+    "created_at": "2026-06-07T21:09:46.162Z",
+    "updated_at": "2026-06-07T21:09:46.162Z",
+    "mentorship": 24,
+    "date": "2026-04-28",
+    "hours": "10.0",
+    "notes": "Session de demonstration.",
+    "created_by": 1,
+    "skills_worked": [
+      97,
+      98
+    ]
+  }
+},
+{
+  "model": "mentorship.skillvalidationrequest",
+  "pk": 13,
+  "fields": {
+    "created_at": "2026-06-07T21:09:46.144Z",
+    "updated_at": "2026-06-07T21:09:46.144Z",
+    "mentorship": 19,
+    "skill": 80,
+    "requested_by": 81,
+    "status": "APPROUVEE",
+    "validated_by": 1,
+    "decided_at": "2026-06-07T21:09:46.144Z",
+    "decision_note": ""
+  }
+},
+{
+  "model": "mentorship.skillvalidationrequest",
+  "pk": 14,
+  "fields": {
+    "created_at": "2026-06-07T21:09:46.145Z",
+    "updated_at": "2026-06-07T21:09:46.145Z",
+    "mentorship": 19,
+    "skill": 79,
+    "requested_by": 81,
+    "status": "APPROUVEE",
+    "validated_by": 1,
+    "decided_at": "2026-06-07T21:09:46.145Z",
+    "decision_note": ""
+  }
+},
+{
+  "model": "mentorship.skillvalidationrequest",
+  "pk": 15,
+  "fields": {
+    "created_at": "2026-06-07T21:09:46.145Z",
+    "updated_at": "2026-06-07T21:09:46.145Z",
+    "mentorship": 19,
+    "skill": 76,
+    "requested_by": 81,
+    "status": "APPROUVEE",
+    "validated_by": 1,
+    "decided_at": "2026-06-07T21:09:46.145Z",
+    "decision_note": ""
+  }
+},
+{
+  "model": "mentorship.skillvalidationrequest",
+  "pk": 16,
+  "fields": {
+    "created_at": "2026-06-07T21:09:46.154Z",
+    "updated_at": "2026-06-07T21:09:46.154Z",
+    "mentorship": 20,
+    "skill": 81,
+    "requested_by": 82,
+    "status": "APPROUVEE",
+    "validated_by": 1,
+    "decided_at": "2026-06-07T21:09:46.154Z",
+    "decision_note": ""
+  }
+},
+{
+  "model": "governance.matchingconfig",
+  "pk": 1,
+  "fields": {
+    "created_at": "2026-06-07T20:16:06.596Z",
+    "updated_at": "2026-06-07T20:16:06.596Z",
+    "max_distance_km": 150,
+    "weight_region": 40,
+    "weight_craft": 30,
+    "weight_skills": 20,
+    "weight_slots": 10,
+    "w_coverage": 60,
+    "w_proximity": 25,
+    "w_availability": 15,
+    "expected_sessions_per_month": 4,
+    "abandon_threshold_days": 21,
+    "min_hours_certification": 100,
+    "min_skills_certification": 3
+  }
+}
+]

@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block title %}Profil &mdash; Hirfa Junior{% endblock %}
+{% block content %}
+    <div class="page-head">
+        <h1>👋 Bonjour {{ user_obj.get_full_name|default:user_obj.username }}</h1>
+        <span class="badge badge-ACTIVE">{{ user_obj.get_role_display }}</span>
+    </div>
+    <div class="card" style="max-width:560px">
+        <h2>Mon profil</h2>
+        <table class="kv">
+            <tr><td>Identifiant</td><td>{{ user_obj.username }}</td></tr>
+            <tr><td>Rôle</td><td>{{ user_obj.get_role_display }}</td></tr>
+            <tr><td>E-mail</td><td>{{ user_obj.email|default:"—" }}</td></tr>
+            <tr><td>Région</td><td>{{ user_obj.get_region_display|default:"—" }}</td></tr>
+            {% if user_obj.birth_date %}
+            <tr><td>Date de naissance</td><td>{{ user_obj.birth_date }}</td></tr>
+            {% endif %}
+        </table>
+        <p style="margin-top:1.2rem">
+            <a class="btn" href="{% url 'mentorship:mentorship_list' %}">Voir mes mentorats</a>
+            {% if user_obj.role == 'APPRENTI' %}
+            <a class="btn btn-outline" href="{% url 'mentorship:request_create' %}">Nouvelle demande</a>
+            {% elif user_obj.role == 'COORDINATEUR' %}
+            <a class="btn btn-outline" href="{% url 'governance:dashboard' %}">Tableau de bord</a>
+            {% endif %}
+        </p>
+    </div>
+{% endblock %}

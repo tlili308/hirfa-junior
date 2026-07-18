@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}Demandes &mdash; Hirfa Junior{% endblock %}
+{% block content %}
+    <h1>Demandes de mentorat</h1>
+    <table class="grid">
+        <tr><th>Apprenti</th><th>Metier</th><th>Region</th><th>Statut</th><th>Cree le</th><th></th></tr>
+        {% for r in requests %}
+        <tr>
+            <td>{{ r.apprentice.user.get_full_name|default:r.apprentice.user.username }}</td>
+            <td>{{ r.craft.name }}</td>
+            <td>{{ r.get_region_display }}</td>
+            <td><span class="badge badge-{{ r.status }}">{{ r.get_status_display }}</span></td>
+            <td>{{ r.created_at|date:"d/m/Y" }}</td>
+            <td><a class="btn btn-sm" href="{% url 'mentorship:request_detail' r.pk %}">Voir</a></td>
+        </tr>
+        {% empty %}
+        <tr><td colspan="6" class="muted">Aucune demande.</td></tr>
+        {% endfor %}
+    </table>
+{% endblock %}

@@ -1,0 +1,38 @@
+# Hirfa Junior - dependances (Python 3.11+)
+# Installation : pip install -r requirements.txt
+
+# --- Coeur ---
+Django==5.2.15
+djangorestframework==3.17.1
+
+# --- GraphQL (integration avancee, critere F6) ---
+graphene-django==3.2.3
+graphene==3.4.3
+graphql-core==3.2.11
+graphql-relay==3.2.0
+
+# --- Configuration ---
+python-decouple==3.8
+
+# --- Outillage developpement ---
+django-extensions==4.1
+
+# --- Donnees / fixtures ---
+pandas==3.0.3
+
+# --- Generation PDF (convention de mentorat) ---
+reportlab==4.5.1
+
+# --- Tests ---
+pytest==9.0.3
+pytest-django==4.12.0
+pytest-cov==7.1.0
+
+# --- Dependances transitives (epinglees pour reproductibilite) ---
+asgiref==3.11.1
+sqlparse==0.5.5
+tzdata==2026.2
+numpy==2.4.6
+python-dateutil==2.9.0.post0
+pillow==12.2.0
+coverage==7.14.1

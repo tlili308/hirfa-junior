@@ -1,0 +1,72 @@
+{% load static %}<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block title %}Hirfa Junior{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'css/main.css' %}">
+</head>
+<body>
+    <a class="skip-link" href="#main">Aller au contenu principal</a>
+
+    <header class="site-header">
+        <div class="bar">
+            <a class="brand" href="/">
+                <span class="logo" aria-hidden="true">🪔</span>
+                <span>Hirfa Junior <small>mentorat artisanal tunisien</small></span>
+            </a>
+            <span class="header-spacer"></span>
+            <div class="user-area">
+                {% if user.is_authenticated %}
+                    <span class="role-chip">{{ user.get_role_display }}</span>
+                    <a href="{% url 'accounts:profile' %}">{{ user.username }}</a>
+                    {% if user.is_staff %}<a href="{% url 'admin:index' %}">Admin</a>{% endif %}
+                    <form action="{% url 'accounts:logout' %}" method="post" style="display:inline">
+                        {% csrf_token %}
+                        <button type="submit" class="linklike-btn">Déconnexion</button>
+                    </form>
+                {% else %}
+                    <a href="{% url 'accounts:login' %}">Connexion</a>
+                    <a href="{% url 'accounts:register' %}">Inscription</a>
+                {% endif %}
+            </div>
+        </div>
+    </header>
+
+    {% if user.is_authenticated %}
+    <nav class="mainnav" aria-label="Navigation principale">
+        <div class="inner">
+            <a href="{% url 'mentorship:mentorship_list' %}" {% if request.path == '/mentorat/' %}class="active"{% endif %}>🤝 Mentorats</a>
+            {% if user.role == 'APPRENTI' %}
+                <a href="{% url 'mentorship:request_create' %}" {% if 'demande/nouvelle' in request.path %}class="active"{% endif %}>➕ Nouvelle demande</a>
+            {% endif %}
+            {% if user.role == 'COORDINATEUR' %}
+                <a href="{% url 'mentorship:request_list' %}" {% if request.path == '/mentorat/demandes/' %}class="active"{% endif %}>📋 Demandes</a>
+                <a href="{% url 'governance:dashboard' %}" {% if 'tableau-de-bord' in request.path %}class="active"{% endif %}>📊 Tableau de bord</a>
+                <a href="{% url 'governance:project_metrics' %}" {% if 'metriques' in request.path %}class="active"{% endif %}>📈 Métriques</a>
+                <a href="{% url 'governance:audit_log' %}" {% if '/audit' in request.path %}class="active"{% endif %}>🛡️ Audit</a>
+                <a href="{% url 'governance:matching_config' %}" {% if 'config/matching' in request.path %}class="active"{% endif %}>⚙️ Configuration</a>
+                <a href="{% url 'catalog:skills_import' %}" {% if 'competences/import' in request.path %}class="active"{% endif %}>⬆️ Import</a>
+            {% endif %}
+        </div>
+    </nav>
+    {% endif %}
+
+    <main id="main">
+        {% block layout %}
+        <div class="container">
+            {% if messages %}
+                <ul class="messages" role="status" aria-live="polite">
+                    {% for message in messages %}<li>{{ message }}</li>{% endfor %}
+                </ul>
+            {% endif %}
+            {% block content %}{% endblock %}
+        </div>
+        {% endblock %}
+    </main>
+
+    <footer class="site-footer">
+        Hirfa Junior — projet académique SESAME 2025-2026 · données 100&nbsp;% synthétiques
+    </footer>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Nouvelle demande &mdash; Hirfa Junior{% endblock %}
+{% block content %}
+    <h1>Nouvelle demande de mentorat</h1>
+    <p class="helptext">Indiquez le metier vise, votre region et vos disponibilites.
+       Le systeme proposera ensuite des maitres avec une explication du score.</p>
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Creer la demande et voir les recommandations</button>
+    </form>
+{% endblock %}

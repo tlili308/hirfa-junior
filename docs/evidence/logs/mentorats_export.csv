@@ -1,0 +1,8 @@
+ID;Apprenti;Maitre;Metier;Etat;Heures;Debut;Fin;Region apprenti
+50;ev_appr;ev_master;Poterie (preuve);Certifiee;100.0;2026-06-09;2026-06-09;Nabeul
+49;Oussama Ferchichi;Ridha Khelifi;Maroquinerie;Active;10.0;2026-06-09;;Tunis
+48;Sara Nasri;Najet Bouzid;Mosaique;En revue;0.0;;;Sousse
+47;Bilel Aouadi;Hedi Jelassi;Vannerie;Demande;0.0;;;Gabes
+46;Ines Hamdi;Mongi Gharbi;Ferronnerie;Suspendue;30.0;2026-06-09;;Sfax
+45;Youssef Mejri;Faten Trabelsi;Tissage;Active;45.0;2026-06-09;;Kairouan
+44;Amira Saidi;Slim Ben Amor;Poterie;Certifiee;120.0;2026-06-09;2026-06-09;Nabeul

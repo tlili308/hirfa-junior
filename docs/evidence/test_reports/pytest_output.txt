@@ -1,0 +1,144 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.3, pytest-9.0.3, pluggy-1.6.0
+django: version: 5.2.15, settings: config.settings.dev (from ini)
+rootdir: C:\Users\nadhe\Desktop\hirfa_junior
+configfile: pytest.ini
+testpaths: apps
+plugins: cov-7.1.0, django-4.12.0
+collected 74 items
+
+apps\accounts\tests.py .                                                 [  1%]
+apps\api\test_api.py ........                                            [ 12%]
+apps\catalog\test_imports.py ...                                         [ 16%]
+apps\catalog\tests.py ...                                                [ 20%]
+apps\core\test_jobs.py .....                                             [ 27%]
+apps\governance\test_metrics.py ....                                     [ 32%]
+apps\governance\test_views.py .......                                    [ 41%]
+apps\mentorship\test_decisions.py ...........                            [ 56%]
+apps\mentorship\test_matching.py ......                                  [ 64%]
+apps\mentorship\test_performance.py ...                                  [ 68%]
+apps\mentorship\test_permissions.py .                                    [ 70%]
+apps\mentorship\test_scenarios.py ...                                    [ 74%]
+apps\mentorship\test_tracking.py .....                                   [ 81%]
+apps\mentorship\tests.py .....                                           [ 87%]
+apps\accounts\tests.py .........                                         [100%]
+
+============================== warnings summary ===============================
+apps/mentorship/test_tracking.py::test_session_figee_apres_7_jours
+  C:\Users\nadhe\Desktop\hirfa_junior\.venv\Lib\site-packages\django\db\models\fields\__init__.py:1612: RuntimeWarning: DateTimeField Session.created_at received a naive datetime (2026-05-30 00:00:00) while time zone support is active.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=============================== tests coverage ================================
+_______________ coverage: platform win32, python 3.14.3-final-0 _______________
+
+Name                                                                                           Stmts   Miss  Cover   Missing
+----------------------------------------------------------------------------------------------------------------------------
+apps\__init__.py                                                                                   0      0   100%
+apps\accounts\__init__.py                                                                          0      0   100%
+apps\accounts\admin.py                                                                            10      0   100%
+apps\accounts\apps.py                                                                              5      0   100%
+apps\accounts\forms.py                                                                            31     16    48%   20-22, 53-56, 61-70
+apps\accounts\managers.py                                                                          6      3    50%   19-22
+apps\accounts\migrations\0001_initial.py                                                           8      0   100%
+apps\accounts\migrations\__init__.py                                                               0      0   100%
+apps\accounts\models.py                                                                           30      4    87%   53, 57, 61, 65
+apps\accounts\tests.py                                                                            25      0   100%
+apps\accounts\urls.py                                                                              4      0   100%
+apps\accounts\validators.py                                                                       14      1    93%   30
+apps\accounts\views.py                                                                            35     11    69%   23-25, 40-49, 55, 60-62
+apps\api\__init__.py                                                                               0      0   100%
+apps\api\apps.py                                                                                   5      0   100%
+apps\api\schema.py                                                                                51      7    86%   46, 64, 72, 77, 79, 83, 85
+apps\api\serializers.py                                                                           39      0   100%
+apps\api\test_api.py                                                                              53      0   100%
+apps\api\urls.py                                                                                  11      0   100%
+apps\api\views.py                                                                                 66     12    82%   65, 69, 73, 82-90
+apps\catalog\__init__.py                                                                           0      0   100%
+apps\catalog\admin.py                                                                             14      0   100%
+apps\catalog\apps.py                                                                               5      0   100%
+apps\catalog\migrations\0001_initial.py                                                            6      0   100%
+apps\catalog\migrations\__init__.py                                                                0      0   100%
+apps\catalog\models.py                                                                            49      1    98%   96
+apps\catalog\services\__init__.py                                                                  0      0   100%
+apps\catalog\services\imports.py                                                                  58      5    91%   72, 79, 102, 106-107
+apps\catalog\test_imports.py                                                                      30      0   100%
+apps\catalog\tests.py                                                                             27      0   100%
+apps\catalog\urls.py                                                                               4      0   100%
+apps\catalog\views.py                                                                             24      3    88%   20-21, 46
+apps\core\__init__.py                                                                              0      0   100%
+apps\core\admin.py                                                                                20      3    85%   17, 20, 23
+apps\core\apps.py                                                                                  5      0   100%
+apps\core\constants.py                                                                            61      0   100%
+apps\core\exceptions.py                                                                            1      0   100%
+apps\core\exports.py                                                                              53      0   100%
+apps\core\jobs.py                                                                                 23      5    78%   51, 56-64
+apps\core\management\__init__.py                                                                   0      0   100%
+apps\core\management\commands\__init__.py                                                          0      0   100%
+apps\core\management\commands\make_evidence.py                                                   124    124     0%   13-261
+apps\core\management\commands\seed_demo.py                                                       154    154     0%   15-432
+apps\core\migrations\0001_initial.py                                                               7      0   100%
+apps\core\migrations\0002_auditlog_auditlog_timestamp_idx.py                                       5      0   100%
+apps\core\migrations\0003_exportjob.py                                                             6      0   100%
+apps\core\migrations\__init__.py                                                                   0      0   100%
+apps\core\models.py                                                                               46      3    93%   77-78, 115
+apps\core\permissions.py                                                                          14      2    86%   27, 44
+apps\core\services.py                                                                             28      1    96%   80
+apps\core\test_jobs.py                                                                            46      0   100%
+apps\governance\__init__.py                                                                        0      0   100%
+apps\governance\admin.py                                                                           9      2    78%   13, 16
+apps\governance\apps.py                                                                            5      0   100%
+apps\governance\forms.py                                                                          12      0   100%
+apps\governance\kpis.py                                                                           46      2    96%   87-88
+apps\governance\metrics.py                                                                        44      5    89%   57-61
+apps\governance\migrations\0001_initial.py                                                         5      0   100%
+apps\governance\migrations\0002_matchingconfig_w_availability_and_more.py                          4      0   100%
+apps\governance\migrations\__init__.py                                                             0      0   100%
+apps\governance\models.py                                                                         28      1    96%   66
+apps\governance\test_metrics.py                                                                   30      0   100%
+apps\governance\test_views.py                                                                     55      0   100%
+apps\governance\urls.py                                                                            4      0   100%
+apps\governance\views.py                                                                          95     17    82%   44, 52, 54, 56, 58, 66, 75, 83, 85, 87, 89, 103, 110, 112, 114, 116, 124
+apps\mentorship\__init__.py                                                                        0      0   100%
+apps\mentorship\admin.py                                                                          76     16    79%   34, 41-57, 92, 96, 123
+apps\mentorship\apps.py                                                                            5      0   100%
+apps\mentorship\forms.py                                                                          23      0   100%
+apps\mentorship\management\__init__.py                                                             0      0   100%
+apps\mentorship\management\commands\__init__.py                                                    0      0   100%
+apps\mentorship\management\commands\detect_abandon.py                                             16     16     0%   12-35
+apps\mentorship\migrations\0001_initial.py                                                         8      0   100%
+apps\mentorship\migrations\0002_mentorshiprequest_matchingrecommendation_session_and_more.py       6      0   100%
+apps\mentorship\migrations\0003_mentorship_mentorship_state_idx.py                                 4      0   100%
+apps\mentorship\migrations\0004_matchingrecommendation_covered_skills_and_more.py                  4      0   100%
+apps\mentorship\migrations\0005_mentorshiprequest_decided_by_and_more.py                           6      0   100%
+apps\mentorship\migrations\__init__.py                                                             0      0   100%
+apps\mentorship\models.py                                                                        129      7    95%   79, 138, 220, 258, 296, 302, 363
+apps\mentorship\services\__init__.py                                                               2      0   100%
+apps\mentorship\services\decisions.py                                                             59      3    95%   116, 137, 175
+apps\mentorship\services\lifecycle.py                                                             21      0   100%
+apps\mentorship\services\matching.py                                                               1      0   100%
+apps\mentorship\services\recommender.py                                                           76      2    97%   80, 82
+apps\mentorship\services\tracking.py                                                              57      2    96%   68, 93
+apps\mentorship\states.py                                                                         31      1    97%   61
+apps\mentorship\templatetags\__init__.py                                                           0      0   100%
+apps\mentorship\templatetags\mentorship_extras.py                                                  7      3    57%   11-13
+apps\mentorship\test_decisions.py                                                                 94      0   100%
+apps\mentorship\test_matching.py                                                                  57      0   100%
+apps\mentorship\test_performance.py                                                               43      0   100%
+apps\mentorship\test_permissions.py                                                               62      0   100%
+apps\mentorship\test_scenarios.py                                                                 55      0   100%
+apps\mentorship\test_tracking.py                                                                  53      0   100%
+apps\mentorship\tests.py                                                                          72      0   100%
+apps\mentorship\urls.py                                                                            4      0   100%
+apps\mentorship\views.py                                                                         235     75    68%   53-54, 70-71, 77-81, 91-92, 116-118, 135, 137, 144, 146, 148, 150, 212-213, 216-217, 238-239, 251-252, 257, 264-270, 276-280, 288, 302-303, 305-306, 320-321, 337-338, 344-370, 383-384, 402-403
+apps\skills\__init__.py                                                                            0      0   100%
+apps\skills\admin.py                                                                              26      0   100%
+apps\skills\apps.py                                                                                5      0   100%
+apps\skills\migrations\0001_initial.py                                                             7      0   100%
+apps\skills\migrations\0002_skillacquisition_acquisition_apprentice_idx.py                         5      0   100%
+apps\skills\migrations\__init__.py                                                                 0      0   100%
+apps\skills\models.py                                                                             42      1    98%   126
+----------------------------------------------------------------------------------------------------------------------------
+TOTAL                                                                                           2831    508    82%
+Coverage HTML written to dir htmlcov
+================== 74 passed, 1 warning in 90.53s (0:01:30) ===================

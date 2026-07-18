@@ -1,0 +1,101 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Tableau de bord &mdash; Hirfa Junior{% endblock %}
+{% block content %}
+    <div class="page-head">
+        <h1>📊 Tableau de bord</h1>
+        <div>
+            <a class="btn btn-sm btn-outline" href="{% url 'governance:mentorships_export_csv' %}">⬇ Export CSV</a>
+            <a class="btn btn-sm" href="{% url 'mentorship:mentorship_list' %}">Liste filtrable</a>
+        </div>
+    </div>
+    <p class="helptext">Indicateurs et graphiques calculés en temps réel depuis la base.</p>
+
+    <div class="kpi-grid">
+        <div class="kpi">
+            <div class="val">{{ kpis.completion.value }}%</div>
+            <div class="lbl">Taux de complétion<br>({{ kpis.completion.done }}/{{ kpis.completion.total }} certifiés)</div>
+        </div>
+        <div class="kpi">
+            <div class="val">{{ kpis.data_validation.value }}%</div>
+            <div class="lbl">Validation des données<br>({{ kpis.data_validation.accepted }} acceptées / {{ kpis.data_validation.rejected }} rejetées)</div>
+        </div>
+        <div class="kpi">
+            <div class="val">{{ kpis.abandon.value }}%</div>
+            <div class="lbl">Taux d'abandon détecté<br>({{ kpis.abandon.flagged }}/{{ kpis.abandon.active }} actifs)</div>
+        </div>
+        <div class="kpi">
+            <div class="val">
+                {% if kpis.permission_coverage.value is not None %}{{ kpis.permission_coverage.value }}%{% else %}N/A{% endif %}
+            </div>
+            <div class="lbl">Couverture tests permissions<br>({{ kpis.permission_coverage.tested }}/{{ kpis.permission_coverage.total }})</div>
+        </div>
+        <div class="kpi">
+            <div class="val">{{ kpis.active_by_region|length }}</div>
+            <div class="lbl">Régions avec mentorats actifs</div>
+        </div>
+    </div>
+
+    <h2 style="margin-top:1.8rem">Statistiques</h2>
+    <div class="chart-grid">
+        <div class="card chart-card">
+            <h3>Mentorats par état</h3>
+            <div class="chart-box"><canvas id="chartState" role="img"
+                aria-label="Répartition des mentorats par état"></canvas></div>
+        </div>
+        <div class="card chart-card">
+            <h3>Mentorats actifs par région</h3>
+            <div class="chart-box"><canvas id="chartRegion" role="img"
+                aria-label="Mentorats actifs par région"></canvas></div>
+        </div>
+        <div class="card chart-card">
+            <h3>Validation des compétences</h3>
+            <div class="chart-box"><canvas id="chartValidation" role="img"
+                aria-label="Validation des compétences"></canvas></div>
+        </div>
+        <div class="card chart-card">
+            <h3>Mentorats par niveau de risque</h3>
+            <div class="chart-box"><canvas id="chartRisk" role="img"
+                aria-label="Mentorats par niveau de risque du métier"></canvas></div>
+        </div>
+    </div>
+
+    {{ charts|json_script:"charts-data" }}
+    <script src="{% static 'js/chart.umd.min.js' %}"></script>
+    <script>
+    (function () {
+        const data = JSON.parse(document.getElementById("charts-data").textContent);
+        const palette = ["#8c5a2b", "#d97706", "#15803d", "#1d4ed8", "#b91c1c",
+                         "#a4662f", "#b45309", "#0f766e", "#7c3aed", "#475569"];
+        const noLegend = { plugins: { legend: { display: false } },
+                           maintainAspectRatio: false,
+                           scales: { y: { beginAtZero: true, ticks: { precision: 0 } } } };
+
+        new Chart(document.getElementById("chartState"), {
+            type: "doughnut",
+            data: { labels: data.by_state.labels,
+                    datasets: [{ data: data.by_state.values, backgroundColor: palette }] },
+            options: { maintainAspectRatio: false, plugins: { legend: { position: "bottom" } } }
+        });
+        new Chart(document.getElementById("chartRegion"), {
+            type: "bar",
+            data: { labels: data.by_region.labels,
+                    datasets: [{ data: data.by_region.values, backgroundColor: "#8c5a2b" }] },
+            options: noLegend
+        });
+        new Chart(document.getElementById("chartValidation"), {
+            type: "doughnut",
+            data: { labels: data.validation.labels,
+                    datasets: [{ data: data.validation.values,
+                                 backgroundColor: ["#15803d", "#b91c1c", "#9ca3af"] }] },
+            options: { maintainAspectRatio: false, plugins: { legend: { position: "bottom" } } }
+        });
+        new Chart(document.getElementById("chartRisk"), {
+            type: "bar",
+            data: { labels: data.by_risk.labels,
+                    datasets: [{ data: data.by_risk.values, backgroundColor: "#d97706" }] },
+            options: noLegend
+        });
+    })();
+    </script>
+{% endblock %}

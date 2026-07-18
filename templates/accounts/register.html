@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}Inscription &mdash; Hirfa Junior{% endblock %}
+{% block layout %}
+<div class="auth-wrap">
+  <div class="auth-card wide">
+    <div class="brand-lg">
+      <div class="logo" aria-hidden="true">🪔</div>
+      <h1 style="margin:.2rem 0">Créer un compte</h1>
+      <p class="muted">Les apprentis doivent avoir entre 16 et 24 ans.</p>
+    </div>
+    {% if messages %}
+      <ul class="messages">{% for m in messages %}<li>{{ m }}</li>{% endfor %}</ul>
+    {% endif %}
+    <form method="post" novalidate>
+      {% csrf_token %}
+      {{ form.as_p }}
+      <button type="submit" style="width:100%">Créer mon compte</button>
+    </form>
+    <p class="muted" style="text-align:center;margin-top:1.1rem">
+      Déjà inscrit ? <a href="{% url 'accounts:login' %}">Connexion</a>
+    </p>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block title %}Métriques projet &mdash; Hirfa Junior{% endblock %}
+{% block content %}
+    <h1>Métriques projet</h1>
+    <p class="helptext">6 métriques d'évaluation calculées en direct depuis la base
+        et les artefacts du projet (PDF section 10).</p>
+
+    <div class="kpi-grid">
+        {% for m in metrics %}
+        <div class="kpi">
+            <div class="val">{% if m.value is None %}N/A{% else %}{{ m.value }}{{ m.unit }}{% endif %}</div>
+            <div class="lbl">{{ m.label }}<br><span class="muted">{{ m.detail }}</span></div>
+        </div>
+        {% endfor %}
+    </div>
+
+    {% for m in metrics %}
+        {% if m.checks %}
+        <h2 style="margin-top:1.5rem">Détail : {{ m.label }}</h2>
+        <table class="grid" style="max-width:480px">
+            <tr><th>Élément</th><th>Présent</th></tr>
+            {% for name, ok in m.checks.items %}
+            <tr><td>{{ name }}</td><td>{% if ok %}✅{% else %}❌{% endif %}</td></tr>
+            {% endfor %}
+        </table>
+        {% endif %}
+    {% endfor %}
+
+    <p style="margin-top:1.5rem"><a href="{% url 'governance:dashboard' %}">&larr; Tableau de bord</a></p>
+{% endblock %}

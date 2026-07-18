@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block title %}Import competences &mdash; Hirfa Junior{% endblock %}
+{% block content %}
+    <h1>Import CSV de competences</h1>
+    <p class="helptext">Colonnes attendues : <code>craft, name, level, prerequisites</code>.
+        Un schema invalide est refuse ; les lignes invalides sont rapportees.</p>
+
+    <form method="post" enctype="multipart/form-data">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Importer</button>
+    </form>
+
+    {% if report %}
+    <div class="panel {% if report.schema_error %}panel-reco{% else %}panel-fact{% endif %}" style="margin-top:1.5rem">
+        <h2>Rapport d'import</h2>
+        {% if report.schema_error %}
+            <p style="color:#b00020"><strong>Import refuse :</strong> {{ report.schema_error }}</p>
+        {% else %}
+            <p>{{ report.total }} ligne(s) traitee(s) : <strong>{{ report.created }} importee(s)</strong>,
+               {{ report.rejected|length }} rejetee(s).</p>
+            {% if report.rejected %}
+            <table class="grid">
+                <tr><th>Ligne</th><th>Donnees</th><th>Erreurs</th></tr>
+                {% for r in report.rejected %}
+                <tr>
+                    <td>{{ r.line }}</td>
+                    <td class="muted">{{ r.data }}</td>
+                    <td style="color:#b00020">{{ r.errors|join:" ; " }}</td>
+                </tr>
+                {% endfor %}
+            </table>
+            {% endif %}
+        {% endif %}
+    </div>
+    {% endif %}
+{% endblock %}

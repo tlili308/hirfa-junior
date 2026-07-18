@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}{% if editing %}Modifier{% else %}Nouvelle{% endif %} session &mdash; Hirfa Junior{% endblock %}
+{% block content %}
+    <h1>{% if editing %}Modifier une session{% else %}Enregistrer une session{% endif %}</h1>
+    <p class="muted">Mentorat : {{ m.apprentice.user.get_full_name|default:m.apprentice.user.username }}
+        &mdash; {{ m.craft.name }}</p>
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Enregistrer</button>
+        <a class="btn btn-muted" href="{% url 'mentorship:mentorship_detail' m.pk %}">Annuler</a>
+    </form>
+{% endblock %}

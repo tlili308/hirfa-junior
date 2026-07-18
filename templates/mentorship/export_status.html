@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Export en cours &mdash; Hirfa Junior{% endblock %}
+{% block head_extra %}{% endblock %}
+{% block content %}
+    {% if not job.is_finished %}
+    <meta http-equiv="refresh" content="1">
+    {% endif %}
+    <h1>Génération de la convention</h1>
+    <p>Tâche #{{ job.id }} ({{ job.job_type }}) —
+        <span class="badge badge-{% if job.status == 'DONE' %}APPROUVEE{% elif job.status == 'FAILED' %}REJETEE{% else %}EN_REVUE{% endif %}">
+            {{ job.get_status_display }}
+        </span>
+    </p>
+
+    {% if job.status == 'PENDING' or job.status == 'RUNNING' %}
+        <p class="muted">Traitement en arrière-plan… cette page se rafraîchit
+            automatiquement chaque seconde (statut interrogeable aussi via
+            <code>status.json</code>).</p>
+    {% elif job.status == 'DONE' %}
+        <p>✅ Convention prête.</p>
+        <a class="btn" href="{% url 'mentorship:export_download' job.id %}">Télécharger le PDF</a>
+    {% else %}
+        <p style="color:#b00020">❌ Échec : {{ job.error }}</p>
+    {% endif %}
+
+    <p style="margin-top:1rem"><a href="{% url 'mentorship:mentorship_detail' job.object_id %}">&larr; Retour au mentorat</a></p>
+{% endblock %}

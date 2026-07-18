@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}Journal d'audit &mdash; Hirfa Junior{% endblock %}
+{% block content %}
+    <h1>Journal d'audit</h1>
+
+    <form class="filters" method="get">
+        <select name="role">
+            <option value="">— Role —</option>
+            {% for val, lbl in roles %}<option value="{{ val }}" {% if filters.role == val %}selected{% endif %}>{{ lbl }}</option>{% endfor %}
+        </select>
+        <input type="text" name="action" placeholder="action contient..." value="{{ filters.action }}">
+        <input type="date" name="from" value="{{ filters.from }}">
+        <input type="date" name="to" value="{{ filters.to }}">
+        <button type="submit" class="btn btn-sm">Filtrer</button>
+        <a class="btn btn-sm btn-muted" href="{% url 'governance:audit_export_csv' %}?role={{ filters.role }}&action={{ filters.action }}&from={{ filters.from }}&to={{ filters.to }}">Export CSV</a>
+    </form>
+
+    <table class="grid">
+        <tr><th>Horodatage</th><th>Auteur</th><th>Role</th><th>Action</th><th>Resultat</th><th>Raison</th></tr>
+        {% for log in logs %}
+        <tr>
+            <td>{{ log.timestamp|date:"d/m/Y H:i:s" }}</td>
+            <td>{{ log.user.username|default:"systeme" }}</td>
+            <td>{{ log.user.get_role_display|default:"—" }}</td>
+            <td><code>{{ log.action }}</code></td>
+            <td><span class="badge badge-{% if log.result == 'BLOCKED' %}REJETEE{% else %}APPROUVEE{% endif %}">{{ log.get_result_display }}</span></td>
+            <td>{{ log.reason|truncatechars:60 }}</td>
+        </tr>
+        {% empty %}<tr><td colspan="6" class="muted">Aucune entree.</td></tr>
+        {% endfor %}
+    </table>
+{% endblock %}
